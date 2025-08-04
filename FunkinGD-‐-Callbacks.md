@@ -11,57 +11,44 @@ func onChangeCharacter(type: String, character_node: Character, oldChacter: Char
 
 * # Note Methods
 ```gdscript
-##Called when a strum is loaded.
-func onLoadStrum(strum: StrumNote, opponent_strum: bool)
 
-##Called when a note is loaded
-func onLoadNote(note: Note)
+func onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
 
-##Called when a note is updated
-func onUpdateNote(note: Note)
+func onLoadNote(note: Note) ##Called when a note is loaded
 
-##Called when a note was spawned.
-func onSpawnNote(note: Note)
+func onUpdateNote(note: Note) ##Called when a note is updated
 
-##Called when a note is hit.
-func hitNote(note: Note)
+func onSpawnNote(note: Note) ##Called when a note was spawned.
 
-##Called when a boyfriend note is hit
-func goodNoteHit(note: Note)
+func hitNote(note: Note) ##Called when a note is hit.
 
-##Called when a dad note is hit
-func opponentNoteHit(note: Note)
+func goodNoteHit(note: Note) ##Called when a boyfriend note is hit
 
-##Called when the player miss a note.
-func onNoteMiss(note: Note)
+func opponentNoteHit(note: Note) ##Called when a dad note is hit
+
+func onNoteMiss(note: Note) ##Called when the player miss a note.
 
 func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
 ```
 
 * # Event Methods
 ```gdscript
-##Called when a event is trigged.
-func onEvent(event: String, variables: Dictionary)
+func onEvent(event: String, variables: Dictionary) ##Called when a event is trigged.
 
-##Called when a event is loaded.
-func onLoadEvent(event: String, variables: Dictionary)
+func onLoadEvent(event: String, variables: Dictionary) ##Called when a event is loaded.
 ```
 
 
 * # General Methods
 ```gdscript
+func onCreate() ##When the script is created
 
- ##When the script is created
-func onCreate():
+func onCreatePost()  ##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
 
-##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
-func onCreatePost() 
 
-##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
-func onUpdate(delta: float) 
+func onUpdate(delta: float) ##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
 
-##When the game is ending the update (Called after update Notes, Events, Icons, etc)
-func onUpdatePost(delta: float)
+func onUpdatePost(delta: float) ##When the game is ending the update (Called after update Notes, Events, Icons, etc)
 
 func onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
 ```
@@ -90,11 +77,9 @@ func onSectionHitOnce()
 
 
 ```gdscript
-##Called when a tween ends.
-func onTweenCompleted(tag: String):
+func onTweenCompleted(tag: String) ##Called when a tween ends.
 
-##Called when a timer ends.
-func onTimerCompleted(tag: String, loops_left: int)
+func onTimerCompleted(tag: String, loops_left: int) ##Called when a timer ends.
 ```
 
 * #  Script Methods
@@ -106,8 +91,7 @@ func onScriptRemoved(script_tag: String)
 
 * # Stage Callbacks
 ```gdscript
-#Called when the camera is moved to a character.
-func onMoveCamera(to_character: String)
+func onMoveCamera(to_character: String) #Called when the camera is moved to a character.
 ```
 
 * # Cutscene Callbacks
