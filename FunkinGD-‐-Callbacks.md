@@ -1,4 +1,4 @@
-* # Character Methods
+* # Character Callbacks
 ```gdscript
 ##Called when a character is loaded(using addCharacterToList from PlayState)
 func onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
@@ -9,7 +9,7 @@ func onChangeCharacter(type: String, character_node: Character, oldChacter: Char
 
 
 
-* # Note Methods
+* # Note Callbacks
 ```gdscript
 
 func onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
@@ -31,7 +31,7 @@ func onNoteMiss(note: Note) ##Called when the player miss a note.
 func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
 ```
 
-* # Event Methods
+* # Event Callbacks
 ```gdscript
 func onEvent(event: String, variables: Dictionary) ##Called when a event is trigged.
 
@@ -54,7 +54,7 @@ func onUpdateScore() ##Called when the score was updated (when the player hits o
 ```
 
 
-* # Song Methods
+* # Song Callbacks
 
 
 ```gdscript
@@ -82,7 +82,7 @@ func onTweenCompleted(tag: String) ##Called when a tween ends.
 func onTimerCompleted(tag: String, loops_left: int) ##Called when a timer ends.
 ```
 
-* #  Script Methods
+* #  Script Callbacks
 ```gdscript
 func onScriptAdded(script_tag: String)
 
