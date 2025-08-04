@@ -1,6 +1,6 @@
 # Camera Methods
-```gdscript
 
+```gdscript
 ##Create and returns a CameraCanvas
 createCamera(target: String) -> CameraCanvas
 
@@ -18,7 +18,7 @@ cameraFade(cam_name: StringName, color: String | Color = '000000', time: float =
 
 ##Returns a [CameraCanvas] created using [method createCamera], or the game's camera, named with [param camera]
 getCamera(camera: Variant) -> CameraCanvas
-
+```
 
 # Property Methods
 
