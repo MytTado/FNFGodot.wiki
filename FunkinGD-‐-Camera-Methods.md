@@ -1,8 +1,8 @@
 # Setters
 
-## setCameraTarget(**target**: String) 
+## setCameraTarget(_target_: String) 
 Sets the camera target
 
-## cameraFlash(**cam**: String | CameraCanvas, **flashColor**: String | Color, **time**: float = 1.0, **force**: bool = false)
+## cameraFlash(_cam_: String | CameraCanvas, _flashColor_: String | Color, _time_: float = 1.0, _force_: bool = false)
 
 Do Camera Flash
