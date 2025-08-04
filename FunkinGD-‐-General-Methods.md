@@ -1,4 +1,4 @@
-# Camera Methods
+* # Camera Methods
 
 ```gdscript
 ##Create and returns a CameraCanvas
@@ -20,7 +20,7 @@ cameraFade(cam_name: StringName, color: String | Color = '000000', time: float =
 getCamera(camera: Variant) -> CameraCanvas
 ```
 
-# Property Methods
+* # Property Methods
 
 ```gdscript
 ##Set a Property. If [param target] set, the function will try to set the property from this object.
