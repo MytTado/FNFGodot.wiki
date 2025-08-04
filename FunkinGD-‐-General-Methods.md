@@ -86,9 +86,6 @@ loadGraphic(object: String | Sprite, image: StringName, width: float = -1, heigh
 ##[b]Note:[/br] Just works if the sprite is not animated.
 setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
 
-
-
-
 #region Order
 ##Set the order of the object in the screen.
 setObjectOrder(object: Variant,order: int)  -> void
@@ -114,6 +111,9 @@ scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0,
 ##Set the scroll factor from the sprite.[br]
 ##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
 setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
+
+##Set Object Blend mode, can be: [code]add,subtract,mix[/code]
+setBlendMode(object: Variant, blend: StringName) -> void
 ```
 
 
@@ -147,7 +147,7 @@ addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: fl
 
 * # Text Methods
 ```gdscript
-##Created Text
+##Creates a Text
 makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText
 
 ##Set the text string
@@ -176,4 +176,141 @@ addText(text: Label | String, front: bool = false) -> void
 
 ##Check if the Text as created
 textsExits(tag: StringName) -> bool
+```
+
+
+* # Tween Methods
+```gdscript
+startTween(tag: StringName,object: Variant, what: Dictionary,time = 1.0, easing: String = '') -> Tween
+
+
+##Similar to [method Tween.tween_method].
+startTweenMethod(tag: StringName, from: Variant, to: Variant, time, ease: StringName, method: Callable) -> Tween
+
+##Do Tween for a [ShaderMaterial].[br][br]
+##[code]shader[/code] can be a [ShaderMaterial] or a tag([String]) used in [method initShader].
+##Example of Code:[codeblock]
+##var shader_material: ShaderMaterial = Paths.loadShader('ChromaticAbberration')
+##setShaderFloat(shader_material,'strength',0.005)
+##doShaderTween(shader_material,'strength',0.0,0.2,'linear','chrom_tag')
+##
+##initShader('ChromaticAbberation','chrom')
+##setShaderFloat('chrom','strength',0.01)
+##doShaderTween('chrom','strength',0.0,0.2,'linear','chrom_tag')[/codeblock]
+doShaderTween(shader: Variant, parameter: StringName, value: float, time: float, ease: StringName = 'linear', tag: StringName = '') -> Tween
+
+##Cancel the Tween. See also [method startTween].
+cancelTween(tag: String)
+
+##Detect if the a Tween is running by its tag.
+isTweenRunning(tag: StringName) -> bool
+
+##Create a TweenZoom for cameras.
+doTweenZoom(tag:StringName ,object: Variant, toZoom, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+##Create a Tween changing the x value, can be usefull not just for positions, but for anothers variables too, the same for the different tweens.
+##Example: [codeblock]
+##doTweenX('tween','boyfriend',2) #Make a tween of the boyfriend position.
+##doTweenX('tween','boyfriend.offset',2) #Make a tween of the boyfriend offset.
+##[/codeblock]
+##See also [method doTweenY] and [method doTweenAngle].
+doTweenX(tag: StringName,object: Variant, to: Variant, time: float = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+##Create a Tween for the y value. See also [method doTweenX] and [method doTweenAngle].
+doTweenY(tag: StringName,object: Variant, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the alpha of a [Node]. See also [method doTweenColor].
+doTweenAlpha(tag: StringName, object: Variant, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+	
+##Creates a Tween for the color of a [Node]. See also [method doTweenAlpha].
+doTweenColor(tag: StringName, object: Variant,color: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the rotation of a [Node]. See also [method doTweenX] and [method doTweenY].
+doTweenAngle(tag: StringName, object: Variant, to, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+#region Note Tweens
+##Start Note Tween. See also [method startTween].
+startNoteTween(tag: StringName,noteID, properties: Dictionary, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+##Create a Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
+noteTweenX(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the rotation of a Note. See also [method noteTweenX] and [method noteTweenAngle].
+noteTweenY(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the rotation of a Note. See also [method noteTweenColor].
+noteTweenAlpha(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
+noteTweenAngle(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+
+##Create sa Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
+noteTweenDirection(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+
+##Creates a Tween for the color of a Note. See also [method noteTweenAlpha].
+noteTweenColor(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+```
+
+
+* # Note Methods
+```gdscript
+##Returns a new Strum Note. If you want to add the Strum to a group, see also [method addSpriteToGroup].
+static func createStrumNote(image_path: StringName, note_data: int = 0, tag: String = ''):
+	var strum: StrumNote = StrumNote.new(note_data)
+	strum.texture = image_path
+	if tag:
+		if spritesCreated.get(tag):
+			spritesCreated[tag].queue_free()
+		spritesCreated[tag] = strum
+	return strum
+```
+
+
+* # Shader Methods
+```gdscript
+initShader(shader: StringName, tag: StringName = '', obrigatory: bool = false) -> ShaderMaterial
+	
+##Add [Material] to a [code]camera[/code], [code]shader[/code] can be a [String] or a [Array].[br][br]
+##[b]OBS:[/b] If the [code]shader[/code] was not started using [method initShader], this function will call automatically.
+##[br][br]Example of code:[codeblock]
+##var shader_material1 = ShaderMaterial.new()
+##var shader_material2 = ShaderMaterial.new()
+##addShaderCamera('game',shader_material1)
+##addShaderCamera('game',shader_material2)
+###or
+##addShaderCamera('game',[shader_material1,shader_material2])
+###or
+##addShaderCamera('game',['ChromaticAberration',shader_material2])
+##[/codeblock][br]
+##If you want to add the same shader in more cams:
+##[codeblock]
+##addShaderCamera(['game','hud'],shader_material2)
+##[/codeblock]
+##[b]Note:[/b] The same works for [method removeShaderCamera].
+##[br][br]See also [method setSpriteShader].
+addShaderCamera(camera: Variant, shader: Variant) -> void
+	
+##Remove shader from the camera, [code]shader[/code] can be a [String] or a [Array].
+##[br]See also [method addShaderCamera].
+removeShaderCamera(camera: Variant, shader: Variant) -> void
+
+##Set the sprite's shader, [code]shader[/code] can be a [ShaderMaterial] or a [String].
+##[br][br]See also [method addShaderCamera].
+setSpriteShader(object: Variant, shader: Variant) -> void
+
+##Remove the current shader from the object
+removeSpriteShader(object: Variant) -> void
+
+#region Shader Values Methods
+##Add [code]value[/code] to a [u][float] parameter[/u] of a [code]shader[/code] created using [method initShader].
+addShaderFloat(shader: Variant, parameter: StringName, value: float)
+		
+##Sets the parameter of the [param shader].
+setShaderParameter(shader: StringName, shaderVar: StringName, variable: Variant) -> void
+
+##Gets Shader Float
+getShaderFloat(shader: StringName, shaderVar: StringName) -> float
+
+##Get Shader Bool, see also [method initShader]
+getShaderBool(shader: StringName, shaderVar: StringName) -> bool
 ```
