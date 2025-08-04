@@ -323,6 +323,10 @@ setHealth(value: float) -> void
 
 ##Returns the game health
 getHealth() -> float:
+
+
+##Starts a Video.
+startVideo(path: Variant, isCutscene: bool = true) -> VideoStreamPlayer
 ```
 
 
@@ -355,4 +359,40 @@ callOnScripts(function: StringName, parameters: Array = [], return_values: bool 
 
 ##Calls a object method, if exists, and returns his value.
 callMethod(object: Variant, function: String, variables: Array = []) -> Variant
+
+##Trigger Event, if [code]value2[/code] is setted, [variables] will be considered as a value1;[br]
+##Example: [codeblock]
+###Similar to the old versions of Psych Engine, more limited.
+##triggerEvent('eventName','value1','value2')
+##
+###Can set multiply variables, useful for complex events
+##triggerEvent('eventName',{'x': 0.0,'y': 0.0,'angle': 0.0})
+##[/codeblock]
+triggerEvent(event: StringName,variables: Variant = '', value2: Variant = '')
+```
+
+
+
+* # Color Methods
+```gdscript
+##Return [Color] using Hex
+getColorFromHex(color: StringName, default: Color = Color.WHITE) -> Color
+
+##Returns a [Color] using a [Array][[color=red]r[/color], [color=green]g[/color], [color=blue]b[/color]]:
+##Example:[codeblock]
+##getColorFromArray([255,255,255],true)# Returns Color.WHITE (Color(1,1,1))
+##getColorFromArray([1,1,1],false) #Also returns Color.WHITE (Color(1,1,1))
+##getColorFromArray([255,0,0])# Returns Color(1,0,0)
+##[/codeblock]
+getColorFromArray(array: Array, divided_by_255: bool = true)-> Color
+
+##Returns a [Color] using his name:
+##Example:[codeblock]
+##getColorFromName('red')# Returns Color.RED (Color(1,0,0))
+##getColorFromName('white') #Returns Color.WHITE (Color(1,1,1))
+##getColorFromName('BLACK') #Returns Color.BLACK (Color(0,0,0))
+##getColorFromName('invalid color') #Returns Color.WHITE(default)
+##getColorFromName([255,0,0])# Returns Color(1,0,0)
+##[/codeblock]
+getColorFromName(color_name: StringName, default: Color = Color.WHITE) -> Color:
 ```
