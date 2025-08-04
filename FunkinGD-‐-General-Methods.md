@@ -68,6 +68,15 @@ addSpriteToCamera(object: Variant, camera: CameraCanvas | Node, front: bool = fa
 
 ##Remove [Sprite] of the game. When [code]delete[/code] is true, the sprite will be remove completely.
 removeSprite(object: Variant, delete: bool = false) -> void
+
+makeGraphic(object: Variant,width: float = 0.0,height: float = 0.0,color: StringName = 'FFFFFF') -> void
+
+##Load image in the sprite.
+loadGraphic(object: String | Sprite, image: StringName, width: float = -1, height: float = -1) -> void
+
+##Changes the image size of the sprite.[br]
+##[b]Note:[/br] Just works if the sprite is not animated.
+setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
 ```
 
 
