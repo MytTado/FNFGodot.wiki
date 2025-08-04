@@ -19,10 +19,10 @@ cameraFade(cam_name: StringName, color: String | Color = '000000', time: float =
 ##Returns a [CameraCanvas] created using [method createCamera], or the game's camera, named with [param camera]
 getCamera(camera: Variant) -> CameraCanvas
 
-```
 
 # Property Methods
 
+```gdscript
 ##Set a Property. If [param target] set, the function will try to set the property from this object.
 setProperty(property: Variant, value: Variant, target: Variant = null) -> void:
 
@@ -35,3 +35,4 @@ getPropertyFromClass(_class: StringName, variable: StringName) -> Variant
 
 ##Set a class property(can also be a property of a Godot's Class).
 setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void
+```
