@@ -77,6 +77,23 @@ loadGraphic(object: String | Sprite, image: StringName, width: float = -1, heigh
 ##Changes the image size of the sprite.[br]
 ##[b]Note:[/br] Just works if the sprite is not animated.
 setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
+
+##Scale the [param object].
+scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0, centered: bool = false) -> void:
+
+##Set the scroll factor from the sprite.[br]
+##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
+setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
+
+##Set the order of the object in the screen.
+setObjectOrder(object: Variant,order: int)  -> void
+
+##Returns the object's order.
+getObjectOrder(object: String | Node) -> int
+
+
+##Returns if the sprite, created using [method makeSprite] or [method makeAnimatedSprite] or [method setVar], exists.
+spriteExists(tag: StringName) -> bool
 ```
 
 
