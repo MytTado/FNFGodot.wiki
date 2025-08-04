@@ -1,6 +1,8 @@
 * # Camera Methods
 
 ```gdscript
+
+
 ##Create and returns a CameraCanvas
 createCamera(target: String) -> CameraCanvas
 
@@ -27,36 +29,41 @@ getCamera(camera: Variant) -> CameraCanvas
 
 
 ```gdscript
+#region Setters
 ##Set a Property. If [param target] set, the function will try to set the property from this object.
 setProperty(property: Variant, value: Variant, target: Variant = null) -> void:
 
-##Get a Property.
-getProperty(property: String, from: Variant = null) -> Variant
 
-
-##Get a Property From Class(can also acess the Godot's Class).
-getPropertyFromClass(_class: StringName, variable: StringName) -> Variant
+##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
+setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void
 
 ##Set a class property(can also be a property of a Godot's Class).
 setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void
 
+#region Getters
+##Get a Property.
+getProperty(property: String, from: Variant = null) -> Variant
+
+##Get a Property From Class(can also acess the Godot's Class).
+getPropertyFromClass(_class: StringName, variable: StringName) -> Variant
+
 ##Get a Property from a [SpriteGroup] or [Array]. If [param variable] is not set, the function will return the element of the group.
 getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "") -> Variant
 
-##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
-setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void
 ```
 
 
 * # Sprite Methods
 
 ```gdscript
+#region Makers
 ##Creates and returns a [Sprite].
 makeSprite(tag: String, path: Variant = null, x: float = 0, y: float = 0) -> Sprite:
 
 ##Creates and returns a animated [Sprite].
 makeAnimatedSprite(tag: StringName, path: Variant = null, x: float = 0, y: float = 0) -> Sprite
 
+#region Adders
 ##Add [Sprite] to the game.
 addSprite(object: String | Node, front: bool = false) -> void
 
@@ -69,6 +76,7 @@ addSpriteToCamera(object: Variant, camera: CameraCanvas | Node, front: bool = fa
 ##Remove [Sprite] of the game. When [code]delete[/code] is true, the sprite will be remove completely.
 removeSprite(object: Variant, delete: bool = false) -> void
 
+#region Graphic
 makeGraphic(object: Variant,width: float = 0.0,height: float = 0.0,color: StringName = 'FFFFFF') -> void
 
 ##Load image in the sprite.
@@ -78,6 +86,7 @@ loadGraphic(object: String | Sprite, image: StringName, width: float = -1, heigh
 ##[b]Note:[/br] Just works if the sprite is not animated.
 setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
 
+
 ##Scale the [param object].
 scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0, centered: bool = false) -> void:
 
@@ -85,6 +94,7 @@ scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0,
 ##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
 setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
 
+#region Order
 ##Set the order of the object in the screen.
 setObjectOrder(object: Variant,order: int)  -> void
 
