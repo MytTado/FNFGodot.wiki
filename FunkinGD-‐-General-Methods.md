@@ -46,3 +46,33 @@ getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "
 ##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
 setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void
 ```
+
+
+* # Sprite Methods
+
+```gdscript
+##Creates and returns a [Sprite].
+makeSprite(tag: String, path: Variant = null, x: float = 0, y: float = 0) -> Sprite:
+
+##Creates and returns a animated [Sprite].
+makeAnimatedSprite(tag: StringName, path: Variant = null, x: float = 0, y: float = 0) -> Sprite
+
+##Add [Sprite] to the game.
+addSprite(object: String | Node, front: bool = false) -> void
+
+##Add a [Sprite] in a determined order.
+addSpriteAt(object: Variant, order: int = -1) -> void
+
+##Add a [Sprite] to a [param camera].
+addSpriteToCamera(object: Variant, camera: CameraCanvas | Node, front: bool = false) -> void
+
+##Remove [Sprite] of the game. When [code]delete[/code] is true, the sprite will be remove completely.
+removeSprite(object: Variant, delete: bool = false) -> void
+```
+
+
+* # Sprite Groups
+```gdscript
+##Creates a [SpriteGroup]
+createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> SpriteGroup
+```
