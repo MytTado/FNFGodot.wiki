@@ -1,47 +1,60 @@
 * # Character Methods
 ```gdscript
 ##Called when a character is loaded(using addCharacterToList from PlayState)
-##character_node = Character Node
-##type = Character String Type ("boyfriend", "dad" or "gf")
-func onLoadCharacter(character_node: Character, type: String): pass
+func onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
 
-func onChangeCharacter(type: String, character_node: Character, oldChacter: Character): pass
+##Called when a character is changed.
+func onChangeCharacter(type: String, character_node: Character, oldChacter: Character)
 ```
 
 
 
 * # Note Methods
 ```gdscript
-func onLoadStrum(strum: StrumNote, opponent_strum: bool): pass ##Called when a strum is loaded.
+##Called when a strum is loaded.
+func onLoadStrum(strum: StrumNote, opponent_strum: bool)
 
-func onLoadNote(note: Note): pass ##Called when a note is loaded
+##Called when a note is loaded
+func onLoadNote(note: Note)
 
-func onUpdateNote(note: Note): pass ##Called when a note is updated
+##Called when a note is updated
+func onUpdateNote(note: Note)
 
-func hitNote(note: Note): pass ##Called when a note is hit.
+##Called when a note is hit.
+func hitNote(note: Note)
 
-func goodNoteHit(note: Note): pass ##Called when a boyfriend note is hit
+##Called when a boyfriend note is hit
+func goodNoteHit(note: Note)
 
-func opponentNoteHit(note: Note): pass ##Called when a dad note is hit
+##Called when a dad note is hit
+func opponentNoteHit(note: Note)
 ```
 
 * # Event Methods
 ```gdscript
-func onEvent(event: String, variables: Dictionary): pass ##Called whena event is trigged.
+##Called when a event is trigged.
+func onEvent(event: String, variables: Dictionary)
 
-func onLoadEvent(event: String, variables: Dictionary): pass
+##Called when a event is loaded.
+func onLoadEvent(event: String, variables: Dictionary)
 ```
 
 
 * # General Methods
 ```gdscript
-func onCreate(): pass ##When the script is created
 
-func onCreatePost(): pass ##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
+ ##When the script is created
+func onCreate():
 
-func onUpdate(delta: float): pass ##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
+##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
+func onCreatePost() 
 
-func onUpdatePost(delta: float): pass ##When the game is ending the update (Called after update Notes, Events, Icons, etc)
+##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
+func onUpdate(delta: float) 
+
+##When the game is ending the update (Called after update Notes, Events, Icons, etc)
+func onUpdatePost(delta: float)
+
 ```
 * # Song Methods
 ```gdscript
