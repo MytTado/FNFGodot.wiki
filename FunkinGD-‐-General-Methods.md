@@ -1,4 +1,4 @@
-* # Camera Methods
+# Camera Methods
 ```gdscript
 
 ##Create and returns a CameraCanvas
