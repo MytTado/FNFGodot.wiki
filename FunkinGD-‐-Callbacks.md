@@ -89,5 +89,6 @@ func onScriptRemoved(script_tag: String)
 
 * # Stage Callbacks
 ```gdscript
-func onMoveCamera(to_character: String): pass #Called when the camera is moved to a character.
+#Called when the camera is moved to a character.
+func onMoveCamera(to_character: String)
 ```
