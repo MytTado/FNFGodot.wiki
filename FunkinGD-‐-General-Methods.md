@@ -112,3 +112,15 @@ spriteExists(tag: StringName) -> bool
 ##Creates a [SpriteGroup]
 createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> SpriteGroup
 ```
+
+
+* # Animation Methods
+
+```gdscript
+
+##Add animation to a [Sprite] using the prefix of his image and returns the data.
+addAnimationByPrefix(object: Sprite | Variant, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary:
+
+##Add [Animation] to a [Sprite] using the prefix of his image and can set the frames that will be played. Also returns the data.
+addAnimationByIndices(object: Sprite | String, animName: String, xmlAnim: String, indices: Variant = [], frameRate: float = 24, loop: bool = false) -> Dictionary
+```
