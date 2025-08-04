@@ -255,14 +255,7 @@ noteTweenColor(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringN
 * # Note Methods
 ```gdscript
 ##Returns a new Strum Note. If you want to add the Strum to a group, see also [method addSpriteToGroup].
-static func createStrumNote(image_path: StringName, note_data: int = 0, tag: String = ''):
-	var strum: StrumNote = StrumNote.new(note_data)
-	strum.texture = image_path
-	if tag:
-		if spritesCreated.get(tag):
-			spritesCreated[tag].queue_free()
-		spritesCreated[tag] = strum
-	return strum
+createStrumNote(image_path: StringName, note_data: int = 0, tag: String = '')
 ```
 
 
@@ -313,4 +306,53 @@ getShaderFloat(shader: StringName, shaderVar: StringName) -> float
 
 ##Get Shader Bool, see also [method initShader]
 getShaderBool(shader: StringName, shaderVar: StringName) -> bool
+```
+
+
+* # Game Methods
+```gdscript
+##Starts the song count down.
+startCountdown() -> void: game.startCountdown()
+
+
+##Ends the song.
+endSong(skip_transition: bool = false) -> void
+
+##Sets the game health
+setHealth(value: float) -> void
+
+##Returns the game health
+getHealth() -> float:
+```
+
+
+* # Script Methods
+
+```gdscript
+##Returning a new [Object] with the script created, useful if you want to call a function without using [method callScript] or want to change a variable of the script.
+##Example of code:[codeblock]
+##var script = addScript('ghosting_trail')
+##script.time = 0.5
+##script.createTrail()
+##[/codeblock]
+addScript(path: String) -> Object
+
+##Detect if a script[u],created using [method addScript],[/u] is running.
+scriptIsRunning(path: String) -> bool
+
+##Get a script created from the [method addScript].
+getScript(path: String) -> Object
+
+##Remove the script using its path.
+removeScript(path: String)
+
+##Calls a function in the script, returning a [Variant] that the function returns.
+callScript(script: Variant,function: StringName = '', parameters: Array = []) -> Variant
+
+##Calls a function for every script created, 
+##returns a [Array] with the values returned from then if [code]return_values[/code] is true.
+callOnScripts(function: StringName, parameters: Array = [], return_values: bool = false) -> Variant
+
+##Calls a object method, if exists, and returns his value.
+callMethod(object: Variant, function: String, variables: Array = []) -> Variant
 ```
