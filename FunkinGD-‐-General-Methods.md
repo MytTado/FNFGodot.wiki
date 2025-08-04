@@ -87,12 +87,7 @@ loadGraphic(object: String | Sprite, image: StringName, width: float = -1, heigh
 setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
 
 
-##Scale the [param object].
-scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0, centered: bool = false) -> void:
 
-##Set the scroll factor from the sprite.[br]
-##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
-setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
 
 #region Order
 ##Set the order of the object in the screen.
@@ -102,8 +97,23 @@ setObjectOrder(object: Variant,order: int)  -> void
 getObjectOrder(object: String | Node) -> int
 
 
+#region Midpoint
+##Returns the midpoint.x of the [param object]. See also [method getMidpointY].
+getMidpointX(object: String | Sprite) -> float
+
+##Returns the midpoint.y of the [param object]. See also [method getMidpointX].
+getMidpointY(object: String | Sprite) -> float
+
+#region Outro
 ##Returns if the sprite, created using [method makeSprite] or [method makeAnimatedSprite] or [method setVar], exists.
 spriteExists(tag: StringName) -> bool
+
+##Scale the [param object].
+scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0, centered: bool = false) -> void:
+
+##Set the scroll factor from the sprite.[br]
+##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
+setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
 ```
 
 
@@ -119,8 +129,24 @@ createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> Sp
 ```gdscript
 
 ##Add animation to a [Sprite] using the prefix of his image and returns the data.
-addAnimationByPrefix(object: Sprite | Variant, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary:
+addAnimationByPrefix(object: String | Sprite, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary:
 
 ##Add [Animation] to a [Sprite] using the prefix of his image and can set the frames that will be played. Also returns the data.
-addAnimationByIndices(object: Sprite | String, animName: String, xmlAnim: String, indices: Variant = [], frameRate: float = 24, loop: bool = false) -> Dictionary
+addAnimationByIndices(object: String | Sprite, animName: String, xmlAnim: String, indices: Variant = [], frameRate: float = 24, loop: bool = false) -> Dictionary
+
+##Add Animation Frames for the [param object], useful if you are creating custom [Icon]s
+addAnimation(object: Variant, animName: StringName, frames: Array = [], frameRate: float = 24, loop: bool = false) -> Dictionary
+
+##Makes the [param object] play a animation, if exists. If [param force] and the current anim as the same name, that anim will be restarted.
+playAnim(object: String | Sprite, anim: StringName, force: bool = false, reverse: bool = false) -> void
+
+##Add offset for the animation of the [param object].
+addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: float) -> void
+```
+
+
+* # Text Methods
+```gdscript
+##Created Text
+makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText
 ```
