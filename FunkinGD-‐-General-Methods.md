@@ -1,8 +1,18 @@
 * # Camera Methods
-## setCameraTarget(target: <font color="green">String</font>) 
-Sets the camera target
-<font color="#4EC9B0">String</font>
+```gdscript
 
-## cameraFlash(cam: _String | CameraCanvas_, flashColor: _String | Color_, time: float = 1.0, force: _bool_ = false)
+##Create and returns a CameraCanvas
+createCamera(target: String) -> CameraCanvas
 
-Do Camera Flash
+##Sets the game camera target
+setCameraTarget(target: String("boyfriend","girlfriend","dad")) -> void
+
+##Do Camera Flash
+cameraFlash(cam: String | CameraCanvas, flashColor: String | Color, time: float = 1.0, force: _bool_ = false) -> void
+
+##Make a camera shake.
+cameraShake(cam: StringName, intensity: float = 0.0, time: float = 1.0) -> void
+
+##Make a fade in, or out, in the camera.
+cameraFade(cam_name: StringName, color: String | Color = '000000', time: float = 1.0, force: bool = false, fadeIn: bool = true) -> void
+```
