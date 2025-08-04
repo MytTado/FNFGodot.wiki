@@ -20,6 +20,9 @@ func onLoadNote(note: Note)
 ##Called when a note is updated
 func onUpdateNote(note: Note)
 
+##Called when a note was spawned.
+func onSpawnNote(note: Note)
+
 ##Called when a note is hit.
 func hitNote(note: Note)
 
@@ -28,6 +31,11 @@ func goodNoteHit(note: Note)
 
 ##Called when a dad note is hit
 func opponentNoteHit(note: Note)
+
+##Called when the player miss a note.
+func onNoteMiss(note: Note)
+
+func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
 ```
 
 * # Event Methods
@@ -55,23 +63,32 @@ func onUpdate(delta: float)
 ##When the game is ending the update (Called after update Notes, Events, Icons, etc)
 func onUpdatePost(delta: float)
 
+func onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
 ```
-* # Song Methods
-```gdscript
-func onStepHit(): pass ##When a step is hit.
 
-func onBeatHit(): pass ##When a beat is hit.
+
+* # Song Methods
+
+
+```gdscript
+func onSongStart() ##When the song starts.
+
+func onStepHit() ##When a step is hit.
+
+func onBeatHit() ##When a beat is hit.
 
 ## Emitted every time the section is passed during a change.
 ## If the section changes from 3 to 6, this signal will be emitted for sections 4, 5, and 6
-func onSectionHit(): pass
+func onSectionHit()
 
 ## Emitted once after the full section change is completed.
 ## Use this if you only need a single notification per section change.
-func onSectionHitOnce(): pass 
+func onSectionHitOnce()
 ```
 
 * # Tasks Completed
+
+
 ```gdscript
 ##Called when a tween ends.
 func onTweenCompleted(tag: String):
@@ -91,4 +108,36 @@ func onScriptRemoved(script_tag: String)
 ```gdscript
 #Called when the camera is moved to a character.
 func onMoveCamera(to_character: String)
+```
+
+* # Cutscene Callbacks
+
+
+```gdscript
+func onEndCutscene(cutscene_path: String) ##Called when a cutscene ends.
+
+func onSkipCutscene(cutscene_path: String) ##Called when the player skips the cutscene.
+```
+
+
+* # GameOver Callbacks
+
+```gdscript
+func onGameOver() ##called when the game tries to give game over. Use "Function_Stop" to prevent this.
+
+func onGameOverStart() ##Called when the game over state starts.
+```
+
+
+* # Script Callbacks
+```gdscript
+func onDestroy(exiting_song: bool) ##Called when the player is leaving the song(restarting or exiting).
+
+func onScriptRemoved(script: FunkinGD) ##Called when a script is removed.
+```
+
+
+* # Key Callbacks
+```gdscript
+func onKeyEvent(event: InputEventKey) ##Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
 ```
