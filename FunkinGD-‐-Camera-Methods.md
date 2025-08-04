@@ -3,6 +3,6 @@
 ## setCameraTarget(_target_: String) 
 Sets the camera target
 
-## cameraFlash(_cam_: String | CameraCanvas, _flashColor_: String | Color, _time_: float = 1.0, _force_: bool = false)
+## cameraFlash(cam: _String | CameraCanvas_, flashColor: _String | Color_, time: float = 1.0, force: _bool_ = false)
 
 Do Camera Flash
