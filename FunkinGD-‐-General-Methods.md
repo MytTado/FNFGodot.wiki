@@ -149,4 +149,31 @@ addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: fl
 ```gdscript
 ##Created Text
 makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText
+
+##Set the text string
+setTextString(reference: Label | String, text: Variant = '') -> void:
+
+##Returns the string of the Text
+getTextString(tag: StringName) -> String
+
+##Set the color from the text
+setTextColor(text: Label | String, color: Color | String) -> void
+
+##Set Text Border
+setTextBorder(text: Label | String, border: float, color: Color | String= Color.BLACK)
+
+##Set the Font of the Text
+setTextFont(text: Label | String, font = 'vcr.ttf') -> void
+
+##Set the Text Alignment
+setTextAlignment(tag: Label | String, alignmentHorizontal: String= 'left', alignmentVertical: String= '') -> void
+
+##Set the font's size of the Text
+setTextSize(text: Label | String, size: float = 15) -> void
+
+##Add Text to game
+addText(text: Label | String, front: bool = false) -> void
+
+##Check if the Text as created
+textsExits(tag: StringName) -> bool
 ```
