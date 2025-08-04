@@ -35,4 +35,10 @@ getPropertyFromClass(_class: StringName, variable: StringName) -> Variant
 
 ##Set a class property(can also be a property of a Godot's Class).
 setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void
+
+##Get a Property from a [SpriteGroup] or [Array]. If [param variable] is not set, the function will return the element of the group.
+getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "") -> Variant
+
+##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
+setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void
 ```
