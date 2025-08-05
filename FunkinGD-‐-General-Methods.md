@@ -25,25 +25,24 @@ getCamera(camera: Variant) -> CameraCanvas ##Returns a [CameraCanvas] created us
 
 ```gdscript
 #region Setters
-##Set a Property. If [param target] set, the function will try to set the property from this object.
-setProperty(property: Variant, value: Variant, target: Variant = null) -> void:
+
+setProperty(property: Variant, value: Variant, target: Variant = null) -> void: ##Set a Property. If [param target] set, the function will try to set the property from this object.
 
 
-##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
-setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void
 
-##Set a class property(can also be a property of a Godot's Class).
-setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void
+setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void ##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
+
+
+setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void ##Set a class property(can also be a property of a Godot's Class).
 
 #region Getters
-##Get a Property.
-getProperty(property: String, from: Variant = null) -> Variant
 
-##Get a Property From Class(can also acess the Godot's Class).
-getPropertyFromClass(_class: StringName, variable: StringName) -> Variant
+getProperty(property: String, from: Variant = null) -> Variant ##Get a Property.
 
-##Get a Property from a [SpriteGroup] or [Array]. If [param variable] is not set, the function will return the element of the group.
-getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "") -> Variant
+getPropertyFromClass(_class: StringName, variable: StringName) -> Variant ##Get a Property From Class(can also acess the Godot's Class).
+
+
+getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "") -> Variant ##Get a Property from a [SpriteGroup] or [Array]. If [param variable] is not set, the function will return the element of the group.
 
 ```
 
@@ -52,21 +51,18 @@ getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "
 
 ```gdscript
 #region Makers
-##Creates and returns a [Sprite].
-makeSprite(tag: String, path: Variant = null, x: float = 0, y: float = 0) -> Sprite:
 
-##Creates and returns a animated [Sprite].
-makeAnimatedSprite(tag: StringName, path: Variant = null, x: float = 0, y: float = 0) -> Sprite
+makeSprite(tag: String, path: Variant = null, x: float = 0, y: float = 0) -> Sprite ##Creates and returns a [Sprite].
+
+makeAnimatedSprite(tag: StringName, path: Variant = null, x: float = 0, y: float = 0) -> Sprite ##Creates and returns a animated [Sprite].
 
 #region Adders
-##Add [Sprite] to the game.
-addSprite(object: String | Node, front: bool = false) -> void
 
-##Add a [Sprite] in a determined order.
-addSpriteAt(object: Variant, order: int = -1) -> void
+addSprite(object: String | Node, front: bool = false) -> void ##Add [Sprite] to the game.
 
-##Add a [Sprite] to a [param camera].
-addSpriteToCamera(object: Variant, camera: CameraCanvas | Node, front: bool = false) -> void
+addSpriteAt(object: Variant, order: int = -1) -> void ##Add a [Sprite] in a determined order.
+
+addSpriteToCamera(object: Variant, camera: CameraCanvas | Node, front: bool = false) -> void ##Add a [Sprite] to a [param camera].
 
 ##Remove [Sprite] of the game. When [code]delete[/code] is true, the sprite will be remove completely.
 removeSprite(object: Variant, delete: bool = false) -> void
@@ -74,48 +70,40 @@ removeSprite(object: Variant, delete: bool = false) -> void
 #region Graphic
 makeGraphic(object: Variant,width: float = 0.0,height: float = 0.0,color: StringName = 'FFFFFF') -> void
 
-##Load image in the sprite.
-loadGraphic(object: String | Sprite, image: StringName, width: float = -1, height: float = -1) -> void
+
+loadGraphic(object: String | Sprite, image: StringName, width: float = -1, height: float = -1) -> void ##Load image in the sprite.
 
 ##Changes the image size of the sprite.[br]
 ##[b]Note:[/br] Just works if the sprite is not animated.
 setGraphicSize(object: String | Sprite, sizeX: float = -1, sizeY: float = -1) -> void
 
 #region Order
-##Set the order of the object in the screen.
-setObjectOrder(object: Variant,order: int)  -> void
+setObjectOrder(object: Variant,order: int)  -> void ##Set the order of the object in the screen.
 
-##Returns the object's order.
-getObjectOrder(object: String | Node) -> int
+getObjectOrder(object: String | Node) -> int ##Returns the object's order.
 
 
 #region Midpoint
-##Returns the midpoint.x of the [param object]. See also [method getMidpointY].
-getMidpointX(object: String | Sprite) -> float
+getMidpointX(object: String | Sprite) -> float ##Returns the midpoint.x of the [param object]. See also [method getMidpointY].
 
-##Returns the midpoint.y of the [param object]. See also [method getMidpointX].
-getMidpointY(object: String | Sprite) -> float
+getMidpointY(object: String | Sprite) -> float ##Returns the midpoint.y of the [param object]. See also [method getMidpointX].
 
 #region Outro
-##Returns if the sprite, created using [method makeSprite] or [method makeAnimatedSprite] or [method setVar], exists.
-spriteExists(tag: StringName) -> bool
+spriteExists(tag: StringName) -> bool ##Returns if the sprite, created using [method makeSprite] or [method makeAnimatedSprite] or [method setVar], exists.
 
-##Scale the [param object].
-scaleObject(object: String | Sprite2D | Control, x: float = 1.0, y: float = 1.0, centered: bool = false) -> void:
 
-##Set the scroll factor from the sprite.[br]
-##This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
-setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void
+scaleObject(object: String | Sprite2D | Control, x: float | Vector2 = 1.0, y: float = 1.0, centered: bool = false) -> void: ##Scale the [param object].
 
-##Set Object Blend mode, can be: [code]add,subtract,mix[/code]
-setBlendMode(object: Variant, blend: StringName) -> void
+
+setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void ##Set the scroll factor from the sprite. This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
+
+setBlendMode(object: Variant, blend: StringName) -> void ##Set Object Blend mode, can be: [code]add,subtract,mix[/code]
 ```
 
 
 * # Sprite Groups
 ```gdscript
-##Creates a [SpriteGroup]
-createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> SpriteGroup
+createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> SpriteGroup ##Creates a [SpriteGroup]
 ```
 
 
@@ -123,54 +111,42 @@ createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> Sp
 
 ```gdscript
 
-##Add animation to a [Sprite] using the prefix of his image and returns the data.
-addAnimationByPrefix(object: String | Sprite, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary:
+addAnimationByPrefix(object: String | Sprite, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary: ##Add animation to a [Sprite] using the prefix of his image and returns the data.
 
-##Add [Animation] to a [Sprite] using the prefix of his image and can set the frames that will be played. Also returns the data.
-addAnimationByIndices(object: String | Sprite, animName: String, xmlAnim: String, indices: Variant = [], frameRate: float = 24, loop: bool = false) -> Dictionary
 
-##Add Animation Frames for the [param object], useful if you are creating custom [Icon]s
-addAnimation(object: Variant, animName: StringName, frames: Array = [], frameRate: float = 24, loop: bool = false) -> Dictionary
+addAnimationByIndices(object: String | Sprite, animName: String, xmlAnim: String, indices: Variant = [], frameRate: float = 24, loop: bool = false) -> Dictionary ##Add [Animation] to a [Sprite] using the prefix of his image and can set the frames that will be played. Also returns the data.
 
-##Makes the [param object] play a animation, if exists. If [param force] and the current anim as the same name, that anim will be restarted.
-playAnim(object: String | Sprite, anim: StringName, force: bool = false, reverse: bool = false) -> void
+addAnimation(object: Variant, animName: StringName, frames: Array = [], frameRate: float = 24, loop: bool = false) -> Dictionary ##Add Animation Frames for the [param object], useful if you are creating custom [Icon]s
 
-##Add offset for the animation of the [param object].
-addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: float) -> void
+playAnim(object: String | Sprite, anim: StringName, force: bool = false, reverse: bool = false) -> void ##Makes the [param object] play a animation, if exists. If [param force] and the current anim as the same name, that anim will be restarted.
+
+addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: float) -> void ##Add offset for the animation of the [param object].
 ```
 
 
 * # Text Methods
 ```gdscript
-##Creates a Text
-makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText
+makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText ##Creates a Text
 
-##Set the text string
-setTextString(reference: Label | String, text: Variant = '') -> void:
 
-##Returns the string of the Text
-getTextString(tag: StringName) -> String
+setTextString(reference: Label | String, text: Variant = '') -> void ##Set the text string
 
-##Set the color from the text
-setTextColor(text: Label | String, color: Color | String) -> void
+getTextString(tag: StringName) -> String ##Returns the string of the Text
 
-##Set Text Border
-setTextBorder(text: Label | String, border: float, color: Color | String= Color.BLACK)
+setTextColor(text: Label | String, color: Color | String) -> void ##Set the color from the text
 
-##Set the Font of the Text
-setTextFont(text: Label | String, font = 'vcr.ttf') -> void
 
-##Set the Text Alignment
-setTextAlignment(tag: Label | String, alignmentHorizontal: String= 'left', alignmentVertical: String= '') -> void
+setTextBorder(text: Label | String, border: float, color: Color | String= Color.BLACK) ##Set Text Border
 
-##Set the font's size of the Text
-setTextSize(text: Label | String, size: float = 15) -> void
+setTextFont(text: Label | String, font = 'vcr.ttf') -> void ##Set the Font of the Text
 
-##Add Text to game
-addText(text: Label | String, front: bool = false) -> void
+setTextAlignment(tag: Label | String, alignmentHorizontal: String= 'left', alignmentVertical: String= '') -> void ##Set the Text Alignment
 
-##Check if the Text as created
-textsExits(tag: StringName) -> bool
+setTextSize(text: Label | String, size: float = 15) -> void ##Set the font's size of the Text
+
+addText(text: Label | String, front: bool = false) -> void ##Add Text to game
+
+textsExits(tag: StringName) -> bool ##Check if the Text as created
 ```
 
 
@@ -179,8 +155,8 @@ textsExits(tag: StringName) -> bool
 startTween(tag: StringName,object: Variant, what: Dictionary,time = 1.0, easing: String = '') -> Tween
 
 
-##Similar to [method Tween.tween_method].
-startTweenMethod(tag: StringName, from: Variant, to: Variant, time, ease: StringName, method: Callable) -> Tween
+
+startTweenMethod(tag: StringName, from: Variant, to: Variant, time, ease: StringName, method: Callable) -> Tween ##Similar to [method Tween.tween_method].
 
 ##Do Tween for a [ShaderMaterial].[br][br]
 ##[code]shader[/code] can be a [ShaderMaterial] or a tag([String]) used in [method initShader].
@@ -194,63 +170,50 @@ startTweenMethod(tag: StringName, from: Variant, to: Variant, time, ease: String
 ##doShaderTween('chrom','strength',0.0,0.2,'linear','chrom_tag')[/codeblock]
 doShaderTween(shader: Variant, parameter: StringName, value: float, time: float, ease: StringName = 'linear', tag: StringName = '') -> Tween
 
-##Cancel the Tween. See also [method startTween].
-cancelTween(tag: String)
 
-##Detect if the a Tween is running by its tag.
-isTweenRunning(tag: StringName) -> bool
+cancelTween(tag: String) ##Cancel the Tween. See also [method startTween].
 
-##Create a TweenZoom for cameras.
-doTweenZoom(tag:StringName ,object: Variant, toZoom, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+isTweenRunning(tag: StringName) -> bool ##Detect if the a Tween is running by its tag.
+
+
+doTweenZoom(tag:StringName ,object: Variant, toZoom, time = 1.0, tweenEase: StringName = 'linear') -> Tween ##Create a TweenZoom for cameras.
 
 ##Create a Tween changing the x value, can be usefull not just for positions, but for anothers variables too, the same for the different tweens.
 ##Example: [codeblock]
 ##doTweenX('tween','boyfriend',2) #Make a tween of the boyfriend position.
 ##doTweenX('tween','boyfriend.offset',2) #Make a tween of the boyfriend offset.
 ##[/codeblock]
-##See also [method doTweenY] and [method doTweenAngle].
-doTweenX(tag: StringName,object: Variant, to: Variant, time: float = 1.0, tweenEase: StringName = 'linear') -> Tween
+doTweenX(tag: StringName,object: Node2D | Node3D | Control | String, to: Variant, time: float = 1.0, tweenEase: StringName = 'linear') -> Tween
 
-##Create a Tween for the y value. See also [method doTweenX] and [method doTweenAngle].
-doTweenY(tag: StringName,object: Variant, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the alpha of a [Node]. See also [method doTweenColor].
-doTweenAlpha(tag: StringName, object: Variant, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
-	
-##Creates a Tween for the color of a [Node]. See also [method doTweenAlpha].
-doTweenColor(tag: StringName, object: Variant,color: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+doTweenY(tag: StringName,object: Node2D | Node3D | Control | String, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the rotation of a [Node]. See also [method doTweenX] and [method doTweenY].
+doTweenAlpha(tag: StringName, object: CanvasItem | String, to: float, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
+doTweenColor(tag: StringName, object: CanvasItem | String,color: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
+
 doTweenAngle(tag: StringName, object: Variant, to, time = 1.0, tweenEase: StringName = 'linear') -> Tween
 
 #region Note Tweens
-##Start Note Tween. See also [method startTween].
 startNoteTween(tag: StringName,noteID, properties: Dictionary, time = 1.0, tweenEase: StringName = 'linear') -> Tween
 
-##Create a Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
 noteTweenX(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the rotation of a Note. See also [method noteTweenX] and [method noteTweenAngle].
 noteTweenY(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the rotation of a Note. See also [method noteTweenColor].
-noteTweenAlpha(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+noteTweenAlpha(tag: StringName,noteID,target = 0.0,time: float = 1.0,tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
-noteTweenAngle(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
+noteTweenAngle(tag: StringName,noteID,target = 0.0,time: float = 1.0,tweenEase: StringName = 'linear') -> Tween
 
-##Create sa Tween for the rotation of a Note. See also [method noteTweenY] and [method noteTweenAngle].
 noteTweenDirection(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
 
-##Creates a Tween for the color of a Note. See also [method noteTweenAlpha].
 noteTweenColor(tag: StringName,noteID,target = 0.0,time = 1.0,tweenEase: StringName = 'linear') -> Tween
 ```
 
 
 * # Note Methods
 ```gdscript
-##Returns a new Strum Note. If you want to add the Strum to a group, see also [method addSpriteToGroup].
-createStrumNote(image_path: StringName, note_data: int = 0, tag: String = '')
+createStrumNote(image_path: StringName, note_data: int = 0, tag: String = '') ##Returns a new Strum Note. If you want to add the Strum to a group, see also [method addSpriteToGroup].
 ```
 
 
@@ -286,42 +249,30 @@ removeShaderCamera(camera: Variant, shader: Variant) -> void
 ##[br][br]See also [method addShaderCamera].
 setSpriteShader(object: Variant, shader: Variant) -> void
 
-##Remove the current shader from the object
-removeSpriteShader(object: Variant) -> void
+removeSpriteShader(object: Variant) -> void ##Remove the current shader from the object
 
 #region Shader Values Methods
-##Add [code]value[/code] to a [u][float] parameter[/u] of a [code]shader[/code] created using [method initShader].
-addShaderFloat(shader: Variant, parameter: StringName, value: float)
+addShaderFloat(shader: Variant, parameter: StringName, value: float) ##Add [code]value[/code] to a [u][float] parameter[/u] of a [code]shader[/code] created using [method initShader].
 		
-##Sets the parameter of the [param shader].
-setShaderParameter(shader: StringName, shaderVar: StringName, variable: Variant) -> void
+setShaderParameter(shader: StringName, shaderVar: StringName, variable: Variant) -> void ##Sets the parameter of the [param shader].
 
-##Gets Shader Float
-getShaderFloat(shader: StringName, shaderVar: StringName) -> float
+getShaderFloat(shader: StringName, shaderVar: StringName) -> float ##Gets Shader Float
 
-##Get Shader Bool, see also [method initShader]
-getShaderBool(shader: StringName, shaderVar: StringName) -> bool
+getShaderBool(shader: StringName, shaderVar: StringName) -> bool ##Get Shader Bool, see also [method initShader]
 ```
 
 
 * # Game Methods
 ```gdscript
-##Starts the song count down.
-startCountdown() -> void: game.startCountdown()
+startCountdown() -> void ##Get Shader Bool, see also [method initShader]
 
+endSong(skip_transition: bool = false) -> void ##Ends the song.
 
-##Ends the song.
-endSong(skip_transition: bool = false) -> void
+setHealth(value: float) -> void ##Sets the game health
 
-##Sets the game health
-setHealth(value: float) -> void
+getHealth() -> float: ##Returns the game health
 
-##Returns the game health
-getHealth() -> float:
-
-
-##Starts a Video.
-startVideo(path: Variant, isCutscene: bool = true) -> VideoStreamPlayer
+startVideo(path: Variant, isCutscene: bool = true) -> VideoStreamPlayer ##Starts a Video.
 ```
 
 
