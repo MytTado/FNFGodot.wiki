@@ -2,7 +2,7 @@
 
 ```gdscript
 
-createCamera(target: String) -> CameraCanvas ##Create and returns a CameraCanvas
+createCamera(tag: String) -> CameraCanvas ##Create and returns a CameraCanvas
 
 cameraSetTarget(target: String("boyfriend","girlfriend","dad")) -> void ##Sets the game camera target
 
