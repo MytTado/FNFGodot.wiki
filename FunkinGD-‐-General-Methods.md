@@ -28,22 +28,16 @@ getCamera(camera: Variant) -> CameraCanvas ##Returns a [CameraCanvas] created us
 
 setProperty(property: Variant, value: Variant, target: Variant = null) -> void: ##Set a Property. If [param target] set, the function will try to set the property from this object.
 
-
-
 setPropertyFromGroup(group: StringName, index: int, variable: StringName, value: Variant) -> void ##Set the [param variable] of the object at the [param index] in a [SpriteGroup] or [Array]
-
 
 setPropertyFromClass(_class: String,variable: StringName,value: Variant) -> void ##Set a class property(can also be a property of a Godot's Class).
 
 #region Getters
-
 getProperty(property: String, from: Variant = null) -> Variant ##Get a Property.
 
 getPropertyFromClass(_class: StringName, variable: StringName) -> Variant ##Get a Property From Class(can also acess the Godot's Class).
 
-
 getPropertyFromGroup(group: StringName, index: int = 0, variable: StringName = "") -> Variant ##Get a Property from a [SpriteGroup] or [Array]. If [param variable] is not set, the function will return the element of the group.
-
 ```
 
 
@@ -57,7 +51,6 @@ makeSprite(tag: String, path: Variant = null, x: float = 0, y: float = 0) -> Spr
 makeAnimatedSprite(tag: StringName, path: Variant = null, x: float = 0, y: float = 0) -> Sprite ##Creates and returns a animated [Sprite].
 
 #region Adders
-
 addSprite(object: String | Node, front: bool = false) -> void ##Add [Sprite] to the game.
 
 addSpriteAt(object: Variant, order: int = -1) -> void ##Add a [Sprite] in a determined order.
@@ -70,7 +63,6 @@ removeSprite(object: Variant, delete: bool = false) -> void
 #region Graphic
 makeGraphic(object: Variant,width: float = 0.0,height: float = 0.0,color: StringName = 'FFFFFF') -> void
 
-
 loadGraphic(object: String | Sprite, image: StringName, width: float = -1, height: float = -1) -> void ##Load image in the sprite.
 
 ##Changes the image size of the sprite.[br]
@@ -82,7 +74,6 @@ setObjectOrder(object: Variant,order: int)  -> void ##Set the order of the objec
 
 getObjectOrder(object: String | Node) -> int ##Returns the object's order.
 
-
 #region Midpoint
 getMidpointX(object: String | Sprite) -> float ##Returns the midpoint.x of the [param object]. See also [method getMidpointY].
 
@@ -91,9 +82,7 @@ getMidpointY(object: String | Sprite) -> float ##Returns the midpoint.y of the [
 #region Outro
 spriteExists(tag: StringName) -> bool ##Returns if the sprite, created using [method makeSprite] or [method makeAnimatedSprite] or [method setVar], exists.
 
-
 scaleObject(object: String | Sprite2D | Control, x: float | Vector2 = 1.0, y: float = 1.0, centered: bool = false) -> void: ##Scale the [param object].
-
 
 setScrollFactor(object: String | Object, x: float = 1, y: float = 1) -> void ##Set the scroll factor from the sprite. This makes the object have a depth effect, [u]the lower the value, the greater the depth[/u].
 
@@ -110,7 +99,6 @@ createSpriteGroup(tag: StringName, index: int = game.dadGroup.get_index()) -> Sp
 * # Animation Methods
 
 ```gdscript
-
 addAnimationByPrefix(object: String | Sprite, animName: String, xmlAnim: String, frameRate: float = 24, loop: bool = false) -> Dictionary: ##Add animation to a [Sprite] using the prefix of his image and returns the data.
 
 
@@ -128,13 +116,11 @@ addOffset(object: String | Sprite, anim: StringName, offsetX: float, offsetY: fl
 ```gdscript
 makeText(tag: String,text: Variant = '', width: float = 500, x: float = 0, y:float = 0) -> GDText ##Creates a Text
 
-
 setTextString(reference: Label | String, text: Variant = '') -> void ##Set the text string
 
 getTextString(tag: StringName) -> String ##Returns the string of the Text
 
 setTextColor(text: Label | String, color: Color | String) -> void ##Set the color from the text
-
 
 setTextBorder(text: Label | String, border: float, color: Color | String= Color.BLACK) ##Set Text Border
 
@@ -153,8 +139,6 @@ textsExits(tag: StringName) -> bool ##Check if the Text as created
 * # Tween Methods
 ```gdscript
 startTween(tag: StringName,object: Variant, what: Dictionary,time = 1.0, easing: String = '') -> Tween
-
-
 
 startTweenMethod(tag: StringName, from: Variant, to: Variant, time, ease: StringName, method: Callable) -> Tween ##Similar to [method Tween.tween_method].
 
@@ -175,7 +159,6 @@ cancelTween(tag: String) ##Cancel the Tween. See also [method startTween].
 
 isTweenRunning(tag: StringName) -> bool ##Detect if the a Tween is running by its tag.
 
-
 doTweenZoom(tag:StringName ,object: Variant, toZoom, time = 1.0, tweenEase: StringName = 'linear') -> Tween ##Create a TweenZoom for cameras.
 
 ##Create a Tween changing the x value, can be usefull not just for positions, but for anothers variables too, the same for the different tweens.
@@ -184,7 +167,6 @@ doTweenZoom(tag:StringName ,object: Variant, toZoom, time = 1.0, tweenEase: Stri
 ##doTweenX('tween','boyfriend.offset',2) #Make a tween of the boyfriend offset.
 ##[/codeblock]
 doTweenX(tag: StringName,object: Node2D | Node3D | Control | String, to: Variant, time: float = 1.0, tweenEase: StringName = 'linear') -> Tween
-
 
 doTweenY(tag: StringName,object: Node2D | Node3D | Control | String, to: Variant, time = 1.0, tweenEase: StringName = 'linear') -> Tween
 
@@ -240,7 +222,7 @@ initShader(shader: StringName, tag: StringName = '', obrigatory: bool = false) -
 ##[b]Note:[/b] The same works for [method removeShaderCamera].
 ##[br][br]See also [method setSpriteShader].
 addShaderCamera(camera: Variant, shader: Variant) -> void
-	
+
 ##Remove shader from the camera, [code]shader[/code] can be a [String] or a [Array].
 ##[br]See also [method addShaderCamera].
 removeShaderCamera(camera: Variant, shader: Variant) -> void
@@ -287,14 +269,11 @@ startVideo(path: Variant, isCutscene: bool = true) -> VideoStreamPlayer ##Starts
 ##[/codeblock]
 addScript(path: String) -> Object
 
-##Detect if a script[u],created using [method addScript],[/u] is running.
-scriptIsRunning(path: String) -> bool
+scriptIsRunning(path: String) -> bool ##Detect if a script[u],created using [method addScript],[/u] is running.
 
-##Get a script created from the [method addScript].
-getScript(path: String) -> Object
+getScript(path: String) -> Object ##Get a script created from the [method addScript].
 
-##Remove the script using its path.
-removeScript(path: String)
+removeScript(path: String) ##Remove the script using its path.
 
 ##Calls a function in the script, returning a [Variant] that the function returns.
 callScript(script: Variant,function: StringName = '', parameters: Array = []) -> Variant
@@ -303,8 +282,7 @@ callScript(script: Variant,function: StringName = '', parameters: Array = []) ->
 ##returns a [Array] with the values returned from then if [code]return_values[/code] is true.
 callOnScripts(function: StringName, parameters: Array = [], return_values: bool = false) -> Variant
 
-##Calls a object method, if exists, and returns his value.
-callMethod(object: Variant, function: String, variables: Array = []) -> Variant
+callMethod(object: Object | String, function: String, variables: Array = []) -> Variant ##Calls a object method, if exists, and returns his value.
 
 ##Trigger Event, if [code]value2[/code] is setted, [variables] will be considered as a value1;[br]
 ##Example: [codeblock]
