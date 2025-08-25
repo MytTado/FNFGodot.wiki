@@ -269,11 +269,11 @@ startVideo(path: Variant, isCutscene: bool = true) -> VideoStreamPlayer ##Starts
 ##[/codeblock]
 addScript(path: String) -> Object
 
-scriptIsRunning(path: String) -> bool ##Detect if a script[u],created using [method addScript],[/u] is running.
+scriptIsRunning(path: String) -> bool ##Detects if a script[u],created using [method addScript],[/u] is running.
 
-getScript(path: String) -> Object ##Get a script created from the [method addScript].
+getScript(path: String) -> Object ##Gets a script created from the [method addScript].
 
-removeScript(path: String) ##Remove the script using its path.
+removeScript(path: String) ##Removes the script using its path.
 
 ##Calls a function in the script, returning a [Variant] that the function returns.
 callScript(script: Variant,function: StringName = '', parameters: Array = []) -> Variant
@@ -286,13 +286,18 @@ callMethod(object: Object | String, function: String, variables: Array = []) -> 
 
 ##Trigger Event, if [code]value2[/code] is setted, [variables] will be considered as a value1;[br]
 ##Example: [codeblock]
-###Similar to the old versions of Psych Engine, more limited.
-##triggerEvent('eventName','value1','value2')
+##triggerEvent('eventName','value1','value2') #Similar to the old versions of Psych Engine, more limited.
 ##
-###Can set multiply variables, useful for complex events
-##triggerEvent('eventName',{'x': 0.0,'y': 0.0,'angle': 0.0})
+##triggerEvent('eventName',{'x': 0.0,'y': 0.0,'angle': 0.0}) #Can set multiply variables, useful for complex events
 ##[/codeblock]
 triggerEvent(event: StringName,variables: Variant = '', value2: Variant = '')
+
+##Disables a callback, useful if you no longer need to use them. 
+##Example:
+##[codeblock]
+##disableCallback(self,'onUpdate') #This disable the game to call "onUpdate" in this script
+##[/codeblock]
+disableCallback(script: String | Object, function: String)
 ```
 
 
