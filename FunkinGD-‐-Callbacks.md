@@ -27,7 +27,10 @@ func goodNoteHit(note: Note) ##Called when a boyfriend note is hit
 func opponentNoteHit(note: Note) ##Called when a dad note is hit
 
 func onNoteMiss(note: Note) ##Called when the player miss a note.
+```
 
+* # Splash Callbacks
+```gdscript
 func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
 ```
 
