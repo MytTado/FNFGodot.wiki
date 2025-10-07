@@ -11,7 +11,6 @@ func onChangeCharacter(type: String, character_node: Character, oldChacter: Char
 
 * # Note Callbacks
 ```gdscript
-
 func onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
 
 func onLoadNote(note: Note) ##Called when a note is loaded
@@ -115,7 +114,7 @@ func onSkipCutscene(cutscene_path: String) ##Called when the player skips the cu
 
 * # GameOver Callbacks
 ```gdscript
-func onGameOver() ##called when the game tries to give game over. Use "Function_Stop" to prevent this.
+func onGameOver() ##Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
 
 func onGameOverStart() ##Called when the game over state starts.
 ```
