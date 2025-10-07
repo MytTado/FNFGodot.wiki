@@ -35,7 +35,14 @@ func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or be
 ```gdscript
 func onEvent(event: String, variables: Dictionary) ##Called when a event is trigged.
 
-func onLoadEvent(event: String, variables: Dictionary) ##Called when a event is loaded.
+func onLoadEvent(event: String, variables: Dictionary, position: float) ##Called when a event is loaded.
+
+func onLocalEvent(variables: Dictionary) ##Called when this event is trigged. 
+Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
+
+func onLoadThisEvent(variables: Dictionary, position: float) ##Called when this event is loaded. 
+Example: "Change Character" event is loaded, then "custom_events/Change Character.gd" will call this method.
+
 ```
 
 
@@ -44,7 +51,6 @@ func onLoadEvent(event: String, variables: Dictionary) ##Called when a event is 
 func onCreate() ##When the script is created
 
 func onCreatePost()  ##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
-
 
 func onUpdate(delta: float) ##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
 
@@ -55,8 +61,6 @@ func onUpdateScore() ##Called when the score was updated (when the player hits o
 
 
 * # Song Callbacks
-
-
 ```gdscript
 func onSongStart() ##When the song starts.
 
@@ -73,30 +77,32 @@ func onSectionHit()
 func onSectionHitOnce()
 ```
 
+
 * # Tasks Completed
-
-
 ```gdscript
 func onTweenCompleted(tag: String) ##Called when a tween ends.
 
 func onTimerCompleted(tag: String, loops_left: int) ##Called when a timer ends.
 ```
 
+
 * #  Script Callbacks
 ```gdscript
 func onScriptAdded(script_tag: String)
 
 func onScriptRemoved(script_tag: String)
+
+func onDestroy(exiting_song: bool) ##Called when the script is being removed, normally called when restarting or exiting the song.
 ```
 
 * # Stage Callbacks
 ```gdscript
 func onMoveCamera(to_character: String) #Called when the camera is moved to a character.
+
+func onLoadStage(stage_name: String) #Called when a stage is loaded.
 ```
 
 * # Cutscene Callbacks
-
-
 ```gdscript
 func onEndCutscene(cutscene_path: String) ##Called when a cutscene ends.
 
@@ -105,20 +111,12 @@ func onSkipCutscene(cutscene_path: String) ##Called when the player skips the cu
 
 
 * # GameOver Callbacks
-
 ```gdscript
 func onGameOver() ##called when the game tries to give game over. Use "Function_Stop" to prevent this.
 
 func onGameOverStart() ##Called when the game over state starts.
 ```
 
-
-* # Script Callbacks
-```gdscript
-func onDestroy(exiting_song: bool) ##Called when the player is leaving the song(restarting or exiting).
-
-func onScriptRemoved(script: FunkinGD) ##Called when a script is removed.
-```
 
 
 * # Key Callbacks
