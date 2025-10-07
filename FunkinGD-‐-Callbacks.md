@@ -67,6 +67,8 @@ func onUpdateScore() ##Called when the score was updated (when the player hits o
 ```gdscript
 func onSongStart() ##When the song starts.
 
+func onEndSong() ##When the song ends. Use "return Function_Stop" to cancel the exit to the menu.
+
 func onStepHit() ##When a step is hit.
 
 func onBeatHit() ##When a beat is hit.
@@ -75,9 +77,7 @@ func onBeatHit() ##When a beat is hit.
 ## If the section changes from 3 to 6, this signal will be emitted for sections 4, 5, and 6
 func onSectionHit()
 
-## Emitted once after the full section change is completed.
-## Use this if you only need a single notification per section change.
-func onSectionHitOnce()
+func onSectionHitOnce() ## Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
 ```
 
 
