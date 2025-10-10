@@ -6,7 +6,7 @@ createCamera(tag: String) -> CameraCanvas ##Create and returns a CameraCanvas
 
 cameraSetTarget(target: String("boyfriend","girlfriend","dad")) -> void ##Sets the game camera target
 
-
+##Effects
 cameraFlash(cam: String | CameraCanvas, flashColor: String | Color, time: float = 1.0, force: _bool_ = false) -> void ##Do Camera Flash
 
 cameraShake(cam: StringName, intensity: float = 0.0, time: float = 1.0) -> void ##Make a camera shake.
