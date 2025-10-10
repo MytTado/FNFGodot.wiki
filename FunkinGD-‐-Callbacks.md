@@ -40,10 +40,10 @@ func onEvent(event: String, variables: Dictionary) ##Called when a event is trig
 func onLoadEvent(event: String, variables: Dictionary, position: float) ##Called when a event is loaded.
 
 func onLocalEvent(variables: Dictionary) ##Called when this event is trigged. 
-Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
+#Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
 
 func onLoadThisEvent(variables: Dictionary, position: float) ##Called when this event is loaded. 
-Example: "Change Character" event is loaded, then "custom_events/Change Character.gd" will call this method.
+#Example: "Change Character" event is loaded, then "custom_events/Change Character.gd" will call this method.
 
 ```
 
