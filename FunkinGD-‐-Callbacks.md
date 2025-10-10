@@ -7,8 +7,6 @@ func onLoadCharacter(character_node: Character, type: String("boyfriend", "dad",
 func onChangeCharacter(type: String, character_node: Character, oldChacter: Character)
 ```
 
-
-
 * # Note Callbacks
 ```gdscript
 func onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
@@ -63,9 +61,9 @@ func onUpdateScore() ##Called when the score was updated (when the player hits o
 
 * # Combo Callbacks
 ```gdscript
-func onComboCreated(combo_sprite: Combo, rating: int(0 = epic, 1 = sick, 2 = good, 3 = bad)):
+func onComboCreated(combo_sprite: Node2D, rating: int(0 = epic, 1 = sick, 2 = good, 3 = bad)):
 
-func onNumComboCreated(num_sprite: Combo, number: int, index: int) 
+func onNumComboCreated(num_sprite: Node2D, number: int, index: int) 
 ```
 
 * # Song Callbacks
