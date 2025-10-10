@@ -2,4 +2,4 @@ Welcome to the FNF Godot wiki!
 
 Here will know how to use some editors and functions of the scripts!
 
-Callbacks: [Lol]https://github.com/MytGD/FNFGodot/wiki/FunkinGD-%E2%80%90-Callbacks(url)
+Callbacks: https://github.com/MytGD/FNFGodot/wiki/FunkinGD-%E2%80%90-Callbacks
