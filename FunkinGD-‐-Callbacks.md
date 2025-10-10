@@ -61,6 +61,12 @@ func onUpdatePost(delta: float) ##When the game is ending the update (Called aft
 func onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
 ```
 
+* # Combo Callbacks
+```gdscript
+func onComboCreated(combo_sprite: Combo, rating: Combo.Ratings):
+
+func onNumComboCreated(num_sprite: Combo, number: int, index: int) 
+```
 
 * # Song Callbacks
 ```gdscript
@@ -112,7 +118,7 @@ func onSkipCutscene(cutscene_path: String) ##Called when the player skips the cu
 ```
 
 
-* # GameOver Callbacks
+* # Game Over Callbacks
 ```gdscript
 func onGameOver() ##Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
 
