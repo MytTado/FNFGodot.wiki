@@ -63,7 +63,7 @@ func onUpdateScore() ##Called when the score was updated (when the player hits o
 
 * # Combo Callbacks
 ```gdscript
-func onComboCreated(combo_sprite: Combo, rating: Combo.Ratings):
+func onComboCreated(combo_sprite: Combo, rating: int(0 = epic, 1 = sick, 2 = good, 3 = bad)):
 
 func onNumComboCreated(num_sprite: Combo, number: int, index: int) 
 ```
