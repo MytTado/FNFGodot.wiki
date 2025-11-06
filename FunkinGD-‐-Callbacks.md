@@ -17,7 +17,9 @@ func onUpdateNote(note: Note) ##Called when a note is updated
 
 func onSpawnNote(note: Note) ##Called when a note was spawned.
 
-func hitNote(note: Note) ##Called when a note is hit.
+func onHitNote(note: Note) ##Called when a note is hit.
+
+func onHitThisNote(note: Note) ##Called in the scripts note types. Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
 
 func goodNoteHit(note: Note) ##Called when a boyfriend note is hit
 
