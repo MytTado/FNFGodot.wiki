@@ -1,4 +1,4 @@
-* Character Callbacks
+# Character Callbacks
 ```gdscript
 ##Called when a character is loaded(using addCharacterToList from PlayState)
 onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
@@ -7,7 +7,7 @@ onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"
 onChangeCharacter(type: String, character_node: Character, oldChacter: Character)
 ```
 
-* # Note Callbacks
+# Note Callbacks
 ```gdscript
 onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
 
@@ -29,12 +29,12 @@ opponentNoteHit(note: Note) ##Called when a dad note is hit
 onNoteMiss(note: Note) ##Called when the player miss a note.
 ```
 
-* # Splash Callbacks
+# Splash Callbacks
 ```gdscript
 onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
 ```
 
-* # Event Callbacks
+# Event Callbacks
 ```gdscript
 onEvent(event: String, variables: Dictionary[StringName, Variant]) ##Called when a event is trigged.
 
@@ -62,14 +62,14 @@ onUpdatePost(delta: float) ##When the game is ending the update (Called after up
 onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
 ```
 
-* # Combo Callbacks
+# Combo Callbacks
 ```gdscript
 onComboCreated(combo_sprite: Node2D, rating: int(0 = epic, 1 = sick, 2 = good, 3 = bad)):
 
 onNumComboCreated(num_sprite: Node2D, number: int, index: int) 
 ```
 
-* # Song Callbacks
+# Song Callbacks
 ```gdscript
 onSongStart() ##When the song starts.
 
@@ -87,7 +87,7 @@ onSectionHitOnce() ## Emitted once after the full section change is completed. U
 ```
 
 
-* # Tasks Completed
+# Tasks Completed
 ```gdscript
 onTweenCompleted(tag: String) ##Called when a tween ends.
 
@@ -95,7 +95,7 @@ onTimerCompleted(tag: String, loops_left: int) ##Called when a timer ends.
 ```
 
 
-* #  Script Callbacks
+#  Script Callbacks
 ```gdscript
 onScriptAdded(script_tag: String)
 
@@ -104,14 +104,14 @@ onScriptRemoved(script_tag: String)
 onDestroy() ##Called when the script is being removed, normally called when restarting or exiting the song.
 ```
 
-* # Stage Callbacks
+# Stage Callbacks
 ```gdscript
 onMoveCamera(to_character: String) #Called when the camera is moved to a character.
 
 onLoadStage(stage_name: String) #Called when a stage is loaded.
 ```
 
-* # Cutscene Callbacks
+# Cutscene Callbacks
 ```gdscript
 onEndCutscene(cutscene_path: String) ##Called when a cutscene ends.
 
@@ -119,7 +119,7 @@ onSkipCutscene(cutscene_path: String) ##Called when the player skips the cutscen
 ```
 
 
-* # Game Over Callbacks
+# Game Over Callbacks
 ```gdscript
 onGameOver() ##Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
 
@@ -128,7 +128,7 @@ onGameOverStart() ##Called when the game over state starts.
 
 
 
-* # Key Callbacks
+# Key Callbacks
 ```gdscript
 onKeyEvent(event: InputEventKey) ##Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
 ```
