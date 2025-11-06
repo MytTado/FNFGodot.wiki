@@ -1,4 +1,4 @@
-* # Character Callbacks
+* Character Callbacks
 ```gdscript
 ##Called when a character is loaded(using addCharacterToList from PlayState)
 onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
