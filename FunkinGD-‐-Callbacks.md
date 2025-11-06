@@ -36,11 +36,11 @@ func onSplashCreated(splash: NoteSplash) ##Called when a splash is created or be
 
 * # Event Callbacks
 ```gdscript
-func onEvent(event: String, variables: Dictionary) ##Called when a event is trigged.
+func onEvent(event: String, variables: Dictionary[StringName, Variant]) ##Called when a event is trigged.
 
-func onLoadEvent(event: String, variables: Dictionary, position: float) ##Called when a event is loaded.
+func onLoadEvent(event: String, variables: Dictionary[StringName,Variant], position: float) ##Called when a event is loaded.
 
-func onLocalEvent(variables: Dictionary) ##Called when the event is trigged, but this method is only called in the script event.
+func onLocalEvent(variables: Dictionary[StringName,Variant]) ##Called when the event is trigged, but this method is only called in the script event.
 #Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
 
 func onLoadThisEvent(variables: Dictionary, position: float) ##Called when this event is loaded. 
@@ -101,7 +101,7 @@ func onScriptAdded(script_tag: String)
 
 func onScriptRemoved(script_tag: String)
 
-func onDestroy(exiting_song: bool) ##Called when the script is being removed, normally called when restarting or exiting the song.
+func onDestroy() ##Called when the script is being removed, normally called when restarting or exiting the song.
 ```
 
 * # Stage Callbacks
