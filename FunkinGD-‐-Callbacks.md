@@ -19,7 +19,8 @@ func onSpawnNote(note: Note) ##Called when a note was spawned.
 
 func onHitNote(note: Note) ##Called when a note is hit.
 
-func onHitThisNote(note: Note) ##Called in the scripts note types. Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
+func onHitThisNote(note: Note) ##Called in the script of the note's type. 
+##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
 
 func goodNoteHit(note: Note) ##Called when a boyfriend note is hit
 
@@ -39,7 +40,7 @@ func onEvent(event: String, variables: Dictionary) ##Called when a event is trig
 
 func onLoadEvent(event: String, variables: Dictionary, position: float) ##Called when a event is loaded.
 
-func onLocalEvent(variables: Dictionary) ##Called when this event is trigged. 
+func onLocalEvent(variables: Dictionary) ##Called when the event is trigged, but this method is only called in the script event.
 #Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
 
 func onLoadThisEvent(variables: Dictionary, position: float) ##Called when this event is loaded. 
