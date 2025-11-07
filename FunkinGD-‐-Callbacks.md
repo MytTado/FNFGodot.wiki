@@ -27,6 +27,15 @@ goodNoteHit(note: Note) ##Called when a boyfriend note is hit
 opponentNoteHit(note: Note) ##Called when a dad note is hit
 
 onNoteMiss(note: Note) ##Called when the player miss a note.
+
+goodNoteHitPre(note: Note) ##Called before hit the note. 
+##This method is called before score calculation and before the character play his sing animation.
+
+opponentNoteHitPre(note: Note) ##Called before hit the note. 
+##This method is called before score calculation and before the character play his sing animation.
+
+onNoteMissPre(note: Note)##Called before miss the note. 
+##This method is called before score calculation and before the character play his sing animation.
 ```
 
 # Splash Callbacks
