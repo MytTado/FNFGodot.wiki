@@ -19,7 +19,7 @@
 
 ---
 
-`data: Dictionary`: Contains all the animations. ($\color{#FFAAAA}{Essential!}$ _If it's not in the json, the game will crash)_
+`data: Dictionary`: Contains all the animations. ($\color{#FFAAAA}{Essential!}$ _If it's not in the json, the game will crash)_  
 See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#animation-data-structure)
 
 ---
