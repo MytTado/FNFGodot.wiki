@@ -14,7 +14,7 @@ Called when a strum is loaded.
 ### onLoadNote(note: $\color{#FFBBFF}{Note}$) 
 Called when a note is loaded
 
---- 
+
 
 ### onUpdateNote(note: $\color{#FFBBFF}{Note}$) 
 Called when a note is updated
