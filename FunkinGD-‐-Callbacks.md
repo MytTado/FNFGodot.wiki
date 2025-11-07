@@ -172,7 +172,10 @@ Called when the game tries to give game over. Use "return Function_Stop" to prev
 Called when the game over state starts.
 
 
+* # Shader Methods
 
+### onLoadShader(shader:  $\color{#FFBBFF}{String}$, material: $\color{#FFBBFF}{ShaderMaterial}$, tag:  $\color{#FFBBFF}{String}$)
+Called when a shader is loaded, using `initShader`.
 
 * # Key Callbacks
 ### onKeyEvent(event: $\color{#FFBBFF}{InputEventKey}$) 
