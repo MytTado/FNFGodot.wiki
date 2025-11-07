@@ -36,7 +36,7 @@
     }
 }
 ```
-### Properties:
+### Properties
 
 * `notes`: Notes Data
 * `holdNotes`: Sustain Notes Data
