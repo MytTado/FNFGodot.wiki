@@ -1,4 +1,4 @@
-* Strum Notes/ Notes / Hold Notes
+# Notes Json
 ```json
 {
     "notes": {
@@ -36,5 +36,21 @@
     }
 }
 ```
+### Properties:
 
+* `notes`: Notes Data
+* `holdNotes`: Sustain Notes Data
+* `strums`: Strum Notes Data
+
+---
+
+### Data Properties
+```gdscript
+{
+	"prefix": "xml name"
+	"region": [x,y,width,height] #The region of the image that will be cut. Note that this only works if the prefix is ​​not set or is invalid.
+	"offsets": [x,y]
+	"frameRate": 24.0 #Optional. If not set, the default value is 24.0.
+}
+```
 
