@@ -34,13 +34,13 @@ Called in the script of the note's type.
 
 
 
-## goodNoteHit(note:  $\color{#FFBBFF}{Note}$) 
+### goodNoteHit(note:  $\color{#FFBBFF}{Note}$) 
 Called when a boyfriend note is hit
 
-## opponentNoteHit(note:  $\color{#FFBBFF}{Note}$) 
+### opponentNoteHit(note:  $\color{#FFBBFF}{Note}$) 
 Called when a dad note is hit  
 
-## onNoteMiss(note: $\color{#FFBBFF}{Note}$) 
+### onNoteMiss(note: $\color{#FFBBFF}{Note}$) 
 Called when the player miss a note.
 
 ## Pre Hit Notes Methods
@@ -54,109 +54,128 @@ Called before hit any note.
 ### opponentNoteHitPre(note:  $\color{#FFBBFF}{Note}$) 
 Called before hit the note. 
 
-onNoteMissPre(note: Note)
+### onNoteMissPre(note: Note)
 Called before miss the note. 
 
 # Splash Callbacks
-```gdscript
-onSplashCreated(splash: NoteSplash) ##Called when a splash is created or become visible.
-```
+
+### onSplashCreated(splash: $\color{#FFBBFF}{NoteSplash}$) 
+Called when a splash is created or become visible.
 
 # Event Callbacks
-```gdscript
-onEvent(event: String, variables: Dictionary[StringName, Variant]) ##Called when a event is trigged.
 
-onLoadEvent(event: String, variables: Dictionary[StringName,Variant], position: float) ##Called when a event is loaded.
+### onEvent(event: String, variables: $\color{#FFBBFF}{Dictionary[StringName,Variant]}$) 
+Called when a event is trigged.
 
-onLocalEvent(variables: Dictionary[StringName,Variant]) ##Called when the event is trigged, but this method is only called in the script event.
+### onLoadEvent(event: String, variables: $\color{#FFBBFF}{Dictionary[StringName,Variant]}$, position:  $\color{#FFBBFF}{float}$) 
+Called when a event is loaded.
+
+### onLocalEvent(variables: $\color{#FFBBFF}{Dictionary[StringName,Variant]}$) 
+Called when the event is trigged, but this method is only called in the script event.
 #Example: If "Change Character" event is trigged, then "custom_events/Change Character.gd" will call this method.
 
-onLoadThisEvent(variables: Dictionary, position: float) ##Called when this event is loaded. 
+### onLoadThisEvent(variables: $\color{#FFBBFF}{Dictionary}$, position: $\color{#FFBBFF}{float}$)
+Called when this event is loaded. 
 #Example: "Change Character" event is loaded, then "custom_events/Change Character.gd" will call this method.
 
 ```
 
 
 * # General Methods
-```gdscript
-onCreate() ##When the script is created
 
-onCreatePost()  ##When the every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
+### onCreate()
+When the script is created
 
-onUpdate(delta: float) ##When the game is updating frame. (Called before update Notes, Events, Icons, etc)
+### onCreatePost()  
+Called when every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
 
-onUpdatePost(delta: float) ##When the game is ending the update (Called after update Notes, Events, Icons, etc)
+### onUpdate(delta: float) 
+When the game is updating frame. (Called before update Notes, Events, Icons, etc)
+
+onUpdatePost(delta: float) 
+When the game is ending the update (Called after update Notes, Events, Icons, etc)
 
 onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
-```
 
 # Combo Callbacks
-```gdscript
-onComboCreated(combo_sprite: Node2D, rating: int(0 = epic, 1 = sick, 2 = good, 3 = bad)):
 
-onNumComboCreated(num_sprite: Node2D, number: int, index: int) 
-```
+### onComboCreated(combo_sprite:  $\color{#FFBBFF}{Node2D}$, rating: $\color{#FFBBFF}{int(0 = epic, 1 = sick, 2 = good, 3 = bad)}$)
+
+### onNumComboCreated(num_sprite: $\color{#FFBBFF}{Node2D}$, number: $\color{#FFBBFF}{int}$, index: $\color{#FFBBFF}{int}$) 
+
 
 # Song Callbacks
-```gdscript
-onSongStart() ##When the song starts.
+### onSongStart() 
+When the song starts.
 
-onEndSong() ##When the song ends. Use "return Function_Stop" to cancel the exit to the menu.
+### onEndSong() 
+When the song ends. Use "return Function_Stop" to cancel the exit to the menu.
 
-onStepHit() ##When a step is hit.
+### onStepHit() 
+When a step is hit.
 
-onBeatHit() ##When a beat is hit.
+### onBeatHit() 
+When a beat is hit.
 
-## Emitted every time the section is passed during a change.
-## If the section changes from 3 to 6, this signal will be emitted for sections 4, 5, and 6
-onSectionHit()
 
-onSectionHitOnce() ## Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
+### onSectionHit()
+Emitted every time the section is passed during a change.
+If the section changes from 3 to 6, this signal will be emitted for sections 4, 5, and 6
+
+### onSectionHitOnce() 
+Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
 ```
 
 
 # Tasks Completed
-```gdscript
-onTweenCompleted(tag: String) ##Called when a tween ends.
 
-onTimerCompleted(tag: String, loops_left: int) ##Called when a timer ends.
-```
+### onTweenCompleted(tag: $\color{#FFBBFF}{String}$) ##Called when a tween ends.
+
+### onTimerCompleted(tag: $\color{#FFBBFF}{String}$, loops_left: $\color{#FFBBFF}{int}$) ##Called when a timer ends.
+
 
 
 #  Script Callbacks
-```gdscript
-onScriptAdded(script_tag: String)
 
-onScriptRemoved(script_tag: String)
+### onScriptAdded(script_tag: $\color{#FFBBFF}{String}$)
 
-onDestroy() ##Called when the script is being removed, normally called when restarting or exiting the song.
-```
+### onScriptRemoved(script_tag: $\color{#FFBBFF}{String}$)
+
+### onDestroy()
+Called when the script is being removed, normally called when restarting or exiting the song.
 
 # Stage Callbacks
-```gdscript
-onMoveCamera(to_character: String) #Called when the camera is moved to a character.
 
-onLoadStage(stage_name: String) #Called when a stage is loaded.
+### onMoveCamera(to_character: $\color{#FFBBFF}{String}$) 
+Called when the camera is moved to a character.
+
+### onLoadStage(stage_name: $\color{#FFBBFF}{String}$) 
+Called when a stage is loaded.
+
 ```
 
 # Cutscene Callbacks
-```gdscript
-onEndCutscene(cutscene_path: String) ##Called when a cutscene ends.
 
-onSkipCutscene(cutscene_path: String) ##Called when the player skips the cutscene.
+### onEndCutscene(cutscene_path: $\color{#FFBBFF}{String}$) 
+Called when a cutscene ends.
+
+### onSkipCutscene(cutscene_path: $\color{#FFBBFF}{String}$) 
+Called when the player skips the cutscene.
 ```
 
 
 # Game Over Callbacks
-```gdscript
-onGameOver() ##Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
 
-onGameOverStart() ##Called when the game over state starts.
+### onGameOver() 
+Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
+
+### onGameOverStart() 
+Called when the game over state starts.
 ```
 
 
 
 # Key Callbacks
-```gdscript
-onKeyEvent(event: InputEventKey) ##Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
+### onKeyEvent(event: $\color{#FFBBFF}{InputEventKey}$) 
+Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
 ```
