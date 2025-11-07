@@ -8,7 +8,6 @@ onChangeCharacter(type: String, character_node: Character, oldChacter: Character
 ```
 
 # Note Callbacks
-```gdscript
 onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
 
 onLoadNote(note: Note) ##Called when a note is loaded
@@ -18,6 +17,12 @@ onUpdateNote(note: Note) ##Called when a note is updated
 onSpawnNote(note: Note) ##Called when a note was spawned.
 
 onHitNote(note: Note, character: Character) ##Called when a note is hit.
+
+onPreHitNote(note: Note, character: Character) ##Called before hit any note. 
+##This method is called before score calculation and before the character play his sing animation.
+
+onHitThisNote(note: Note) ##Called in the script of the note's type. 
+##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
 
 onHitThisNote(note: Note) ##Called in the script of the note's type. 
 ##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
@@ -36,7 +41,6 @@ opponentNoteHitPre(note: Note) ##Called before hit the note.
 
 onNoteMissPre(note: Note)##Called before miss the note. 
 ##This method is called before score calculation and before the character play his sing animation.
-```
 
 # Splash Callbacks
 ```gdscript
