@@ -16,7 +16,7 @@ Called when a note is loaded
 
 --- 
 
-### onUpdateNote(note: $\color{#FFBBFF}{Note}$) 
+### onUpdateNote(note: $$\color{#FFBBFF}{Note}$$) 
 Called when a note is updated
 
 ### onSpawnNote(note: $\color{#FFBBFF}{Note}$) 
