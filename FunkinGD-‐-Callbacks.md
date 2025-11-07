@@ -1,11 +1,10 @@
 # Character Callbacks
-```gdscript
+
 ##Called when a character is loaded(using addCharacterToList from PlayState)
 onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
 
 ##Called when a character is changed.
 onChangeCharacter(type: String, character_node: Character, oldChacter: Character)
-```
 
 # Note Callbacks
 ### onLoadStrum(strum: $\color{#FFBBFF}{StrumNote}$, opponent_strum: $\color{#FFBBFF}{bool}$) 
@@ -78,8 +77,6 @@ Called when the event is trigged, but this method is only called in the script e
 Called when this event is loaded. 
 #Example: "Change Character" event is loaded, then "custom_events/Change Character.gd" will call this method.
 
-```
-
 
 * # General Methods
 
@@ -124,7 +121,7 @@ If the section changes from 3 to 6, this signal will be emitted for sections 4, 
 
 ### onSectionHitOnce() 
 Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
-```
+
 
 
 # Tasks Completed
@@ -152,7 +149,7 @@ Called when the camera is moved to a character.
 ### onLoadStage(stage_name: $\color{#FFBBFF}{String}$) 
 Called when a stage is loaded.
 
-```
+
 
 # Cutscene Callbacks
 
@@ -161,7 +158,7 @@ Called when a cutscene ends.
 
 ### onSkipCutscene(cutscene_path: $\color{#FFBBFF}{String}$) 
 Called when the player skips the cutscene.
-```
+
 
 
 # Game Over Callbacks
@@ -171,11 +168,10 @@ Called when the game tries to give game over. Use "return Function_Stop" to prev
 
 ### onGameOverStart() 
 Called when the game over state starts.
-```
+
 
 
 
 # Key Callbacks
 ### onKeyEvent(event: $\color{#FFBBFF}{InputEventKey}$) 
 Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
-```
