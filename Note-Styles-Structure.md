@@ -2,7 +2,7 @@
 ```gdscript
 {
 	"scale": 0.7 #Optional. If not set, that value will be 0.7
-	"data": {[Animation Data Structure]}(url)
+	"data": [{[Animation Data Structure]}(url)](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#animation-data-structure)
 	"offsets": [x,y]
 	"frameRate": 24.0 #Optional. If not set, the default value is 24.0.
 }
