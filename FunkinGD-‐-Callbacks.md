@@ -8,18 +8,28 @@ onChangeCharacter(type: String, character_node: Character, oldChacter: Character
 ```
 
 # Note Callbacks
-onLoadStrum(strum: StrumNote, opponent_strum: bool) ##Called when a strum is loaded.
+### onLoadStrum(strum: $\color{#FFBBFF}{StrumNote}$, opponent_strum: $\color{#FFBBFF}{bool}$) 
+Called when a strum is loaded.
 
-onLoadNote(note: Note) ##Called when a note is loaded
+### onLoadNote(note: $\color{#FFBBFF}{Note}$) 
+Called when a note is loaded
 
-onUpdateNote(note: Note) ##Called when a note is updated
+--- 
 
-onSpawnNote(note: Note) ##Called when a note was spawned.
+### onUpdateNote(note: $\color{#FFBBFF}{Note}$) 
+Called when a note is updated
 
-onHitNote(note: Note, character: Character) ##Called when a note is hit.
+### onSpawnNote(note: $\color{#FFBBFF}{Note}$) 
+Called when a note was spawned.
 
-onPreHitNote(note: Note, character: Character) ##Called before hit any note. 
-##This method is called before score calculation and before the character play his sing animation.
+---
+
+### Note Hit Callbacks
+### onHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
+Called when a note is hit.
+
+## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) ##Called before hit any note. 
+This method is called before score calculation and before the character play his sing animation.
 
 onHitThisNote(note: Note) ##Called in the script of the note's type. 
 ##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
