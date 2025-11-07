@@ -72,13 +72,15 @@ See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot
 
 ---
 
-# Notes Json
-### Properties
+# Json Properties
+## Notes
+* `notes`: Notes Data.
+* `holdNotes`: Sustain Notes Data.
+* `strums`: Strum Notes Data.
 
-* `notes`: Notes Data
-* `holdNotes`: Sustain Notes Data
-* `strums`: Strum Notes Data
-
+## Splashes
+* `holdNoteCover`: Splash Data from Sustain Note.
+* `noteSplash`: Splash from Hit Notes.
 ---
 
 
