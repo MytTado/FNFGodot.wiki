@@ -19,12 +19,12 @@
 
 ---
 
-`data: Dictionary`: Contains all the animations. ($\color{#FFAAAA}{Essential!}$ _If it's not in the json, the game will crash)_  
+`data`: Contains all the animations. ($\color{#FFAAAA}{Essential!}$ _If it's not in the json, the game will crash)_  
 See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#animation-data-structure)
 
 ---
 
-`offsets: Array[x,y]`: Image Offset
+`offsets: Array[x,y]`: Offset _(Optional. If not set, that value will be [100,100])._
 
 ---
 
@@ -39,31 +39,36 @@ See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot
 {
 	"assetPath": "",
 	"prefix": "xml name",
-	"region": [x,y,width,height],
-	"offsets": [x,y],
+	"region": [0.0,0.0,0.0,0.0],
+	"offsets": [0.0,0.0],
 	"frameRate": 24.0
 }
 ```
 
 ## Properties Info
 
-`assetPath`: Image Path. _(Optional. If not set, the sprite will use the default assetPath set in )._
+`assetPath`: Image Path. _(Optional. If not set, the sprite will use the default `assetPath` set in its [Data](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#data-structure))._
+
 ---
 
 `scale`: Image scale. _(Optional. If not set, that value will be 1.0)._
 
 ---
 
-`data: Dictionary`: Contains all the animations. ($\color{#FFAAAA}{Essential!}$ _If it's not in the json, the game will crash)_  
-See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#animation-data-structure)
+`prefix`: Animation's xml name 
 
 ---
 
-`offsets: Array[x,y]`: Image Offset
+`region: Array[x,y,width,height]`: The part of the image that will be displayed in the sprite.  
+**Note**: This value is only used when the `prefix`has not been set.
 
 ---
 
-`frameRate`: Animations Frame Rate. _(Optional. If not set, that value will be 24.0)._
+`offsets: Array[x,y]`: Animation Offset _(Optional. If not set, The sprite will use the `offset` set in the [Data](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#data-structure)).__
+
+---
+
+`frameRate`: Animations Frame Rate. _(Optional. If not set, the sprite will use the default `frameRate` set in its [Data](https://github.com/iMytDev/FNFGodot/wiki/Note-Styles-Structure#data-structure))._
 
 ---
 
