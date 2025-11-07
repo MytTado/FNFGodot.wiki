@@ -45,7 +45,6 @@ Called when the player miss a note.
 
 $\color{#BBBBBB}{Pre Hit Methods}$  
 ---
-### The methods above is called before score calculation and before the character play his sing animation.
 
 
 ## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
