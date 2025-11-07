@@ -1,12 +1,13 @@
-# Character Callbacks
+* # Character Callbacks
 
-##Called when a character is loaded(using addCharacterToList from PlayState)
-onLoadCharacter(character_node: Character, type: String("boyfriend", "dad", "gf"))
+### onLoadCharacter(character_node: $\color{#FFBBFF}{Character}$, type: $\color{#FFBBFF}{String("boyfriend", "dad", "gf")}$)
+Called when a character is loaded(using `addCharacterToList` from PlayState)
 
-##Called when a character is changed.
-onChangeCharacter(type: String, character_node: Character, oldChacter: Character)
 
-# Note Callbacks
+### onChangeCharacter(type: $\color{#FFBBFF}{String}$, character_node: $\color{#FFBBFF}{Character}$, prev_character: $\color{#FFBBFF}{Character}$)
+Called when a character is changed.
+
+* # Note Callbacks
 ### onLoadStrum(strum: $\color{#FFBBFF}{StrumNote}$, opponent_strum: $\color{#FFBBFF}{bool}$) 
 Called when a strum is loaded.
 
@@ -18,7 +19,7 @@ Called when a note is loaded
 ### onUpdateNote(note: $\color{#FFBBFF}{Note}$) 
 Called when a note is updated
 
-### onSpawnNote(note: $\color{#FFBBFF}{Note}$) 
+### onSpawnNote(note: $\color{#FFBBFF}{Note}$)
 Called when a note was spawned.
 
 ---
@@ -56,12 +57,12 @@ Called before hit the note.
 ### onNoteMissPre(note: Note)
 Called before miss the note. 
 
-# Splash Callbacks
+* # Splash Callbacks
 
 ### onSplashCreated(splash: $\color{#FFBBFF}{NoteSplash}$) 
 Called when a splash is created or become visible.
 
-# Event Callbacks
+* # Event Callbacks
 
 ### onEvent(event: String, variables: $\color{#FFBBFF}{Dictionary[StringName,Variant]}$) 
 Called when a event is trigged.
@@ -89,19 +90,20 @@ Called when every assets of the game is loaded (Strum Notes, Notes, scripts, eve
 ### onUpdate(delta: float) 
 When the game is updating frame. (Called before update Notes, Events, Icons, etc)
 
-onUpdatePost(delta: float) 
+### onUpdatePost(delta: float) 
 When the game is ending the update (Called after update Notes, Events, Icons, etc)
 
-onUpdateScore() ##Called when the score was updated (when the player hits or miss a note)
+### onUpdateScore() 
+Called when the score was updated (when the player hits or miss a note)
 
-# Combo Callbacks
+* # Combo Callbacks
 
 ### onComboCreated(combo_sprite:  $\color{#FFBBFF}{Node2D}$, rating: $\color{#FFBBFF}{int(0 = epic, 1 = sick, 2 = good, 3 = bad)}$)
 
 ### onNumComboCreated(num_sprite: $\color{#FFBBFF}{Node2D}$, number: $\color{#FFBBFF}{int}$, index: $\color{#FFBBFF}{int}$) 
 
 
-# Song Callbacks
+* # Song Callbacks
 ### onSongStart() 
 When the song starts.
 
@@ -124,7 +126,7 @@ Emitted once after the full section change is completed. Use this if you only ne
 
 
 
-# Tasks Completed
+* # Tasks Completed
 
 ### onTweenCompleted(tag: $\color{#FFBBFF}{String}$) ##Called when a tween ends.
 
@@ -132,7 +134,7 @@ Emitted once after the full section change is completed. Use this if you only ne
 
 
 
-#  Script Callbacks
+* #  Script Callbacks
 
 ### onScriptAdded(script_tag: $\color{#FFBBFF}{String}$)
 
@@ -141,7 +143,7 @@ Emitted once after the full section change is completed. Use this if you only ne
 ### onDestroy()
 Called when the script is being removed, normally called when restarting or exiting the song.
 
-# Stage Callbacks
+* # Stage Callbacks
 
 ### onMoveCamera(to_character: $\color{#FFBBFF}{String}$) 
 Called when the camera is moved to a character.
@@ -151,7 +153,7 @@ Called when a stage is loaded.
 
 
 
-# Cutscene Callbacks
+* # Cutscene Callbacks
 
 ### onEndCutscene(cutscene_path: $\color{#FFBBFF}{String}$) 
 Called when a cutscene ends.
@@ -161,7 +163,7 @@ Called when the player skips the cutscene.
 
 
 
-# Game Over Callbacks
+* # Game Over Callbacks
 
 ### onGameOver() 
 Called when the game tries to give game over. Use "return Function_Stop" to prevent this.
@@ -172,6 +174,6 @@ Called when the game over state starts.
 
 
 
-# Key Callbacks
+* # Key Callbacks
 ### onKeyEvent(event: $\color{#FFBBFF}{InputEventKey}$) 
 Called when [_unhandle_input](https://docs.godotengine.org/en/4.4/classes/class_node.html#class-node-private-method-unhandled-input) is called.
