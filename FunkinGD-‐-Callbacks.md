@@ -16,7 +16,7 @@ Called when a note is loaded
 
 --- 
 
-### onUpdateNote(note: $$\color{#FFBBFF}{Note}$$) 
+### onUpdateNote(note: $\color{#FFBBFF}{Note}$) 
 Called when a note is updated
 
 ### onSpawnNote(note: $\color{#FFBBFF}{Note}$) 
@@ -24,33 +24,41 @@ Called when a note was spawned.
 
 ---
 
-### Note Hit Callbacks
+## Note Hit Callbacks
 ### onHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
 Called when a note is hit.
 
-## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) ##Called before hit any note. 
-This method is called before score calculation and before the character play his sing animation.
+### onHitThisNote(note:  $\color{#FFBBFF}{Note}$) 
+Called in the script of the note's type.  
+**Example**: If a `"Hurt Note"` is hit, this method will be called in `custom_notetypes/Hurt Note.gd`.
 
-onHitThisNote(note: Note) ##Called in the script of the note's type. 
-##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
 
-onHitThisNote(note: Note) ##Called in the script of the note's type. 
-##Example: If a "Hurt Note" type is pressed, this method will be called in "custom_notetypes/Hurt Note.gd"
 
-goodNoteHit(note: Note) ##Called when a boyfriend note is hit
+## goodNoteHit(note:  $\color{#FFBBFF}{Note}$) 
+Called when a boyfriend note is hit
 
-opponentNoteHit(note: Note) ##Called when a dad note is hit
+## opponentNoteHit(note:  $\color{#FFBBFF}{Note}$) 
+Called when a dad note is hit  
 
-onNoteMiss(note: Note) ##Called when the player miss a note.
+## onNoteMiss(note: $\color{#FFBBFF}{Note}$) 
+Called when the player miss a note.
 
-goodNoteHitPre(note: Note) ##Called before hit the note. 
-##This method is called before score calculation and before the character play his sing animation.
+$\color{#BBBBBB}{Pre Hit Methods}$  
+---
+### The methods above is called before score calculation and before the character play his sing animation.
 
-opponentNoteHitPre(note: Note) ##Called before hit the note. 
-##This method is called before score calculation and before the character play his sing animation.
 
-onNoteMissPre(note: Note)##Called before miss the note. 
-##This method is called before score calculation and before the character play his sing animation.
+## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
+Called before hit any note.
+
+## goodNoteHitPre(note: $\color{#FFBBFF}{Note}$) 
+*Note*: This method is called before score calculation and before the character play his sing animation.
+
+## opponentNoteHitPre(note:  $\color{#FFBBFF}{Note}$) 
+Called before hit the note. 
+
+onNoteMissPre(note: Note)
+Called before miss the note. 
 
 # Splash Callbacks
 ```gdscript
