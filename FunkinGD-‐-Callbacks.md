@@ -43,9 +43,7 @@ Called when a dad note is hit
 ## onNoteMiss(note: $\color{#FFBBFF}{Note}$) 
 Called when the player miss a note.
 
-$\color{#BBBBBB}{Pre Hit Methods}$  
----
-
+## Pre Hit Notes Methods
 
 ## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
 Called before hit any note.
