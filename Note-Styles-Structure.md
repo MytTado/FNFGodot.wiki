@@ -83,13 +83,115 @@ See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot
 * `noteSplash`: Splash from Hit Notes.
 
 
-#Animation Names:
+# Animation Names:
 
 ## Notes:
-`left`: left animation;
-'down': down animation;
-'down': down animation;
+* `left`: left animation;  
+* `down`: down animation;  
+* `up`: up animation;  
+* `right`: right animation;  
+
+## Strum Notes:
+* `leftStatic`: left static animation;
+* `downStatic`: down static animation;
+* `upStatic`: up static animation;
+* `rightStatic`: right static animation;
 ---
+* `leftPressed`: left pressed animation;
+* `downPressed`: down pressed animation;
+* `upPressed`: up pressed animation;
+* `rightPressed`: right pressed animation;
+---
+* `leftStatic`: left static animation;
+* `downStatic`: down static animation;
+* `upStatic`: up static animation;
+* `rightStatic`: right static animation;
+
+## Hold Notes:
+* `left`: left animation;  
+* `down`: down animation;  
+* `up`: up animation;  
+* `right`: right animation;  
+---
+* `leftEnd`: left end animation;  
+* `downEnd`: down end animation;  
+* `upEnd`: up end animation;  
+* `rightEnd`: right end animation;  
+
+
+---
+
+# Json Examples
+
+## funkin.json (Notes Style)
+
+```json
+{
+    "notes": {
+        "assetPath": "noteSkins/notes",
+        "scale": 0.7,
+        "data": {
+            "left": {"prefix": "noteLeft"},
+            "down": {"prefix": "noteDown"},
+            "up": {"prefix": "noteUp"},
+            "right": {"prefix": "noteRight"}
+        }
+    },
+    "strums": {
+        "assetPath": "noteSkins/noteStrumline",
+        "scale": 0.7,
+        "data": {
+            "leftStatic": {"prefix": "staticLeft"},
+            "downStatic": {"prefix": "staticDown"},
+            "upStatic": {"prefix": "staticUp"},
+            "rightStatic": {"prefix": "staticRight"},
+            "leftConfirm": {"prefix": "confirmLeft", "offsets": [40,40]},
+            "downConfirm": {"prefix": "confirmDown", "offsets": [37,37]},
+            "upConfirm": {"prefix": "confirmUp", "offsets": [40,40]},
+            "rightConfirm": {"prefix": "confirmRight", "offsets": [40,40]},
+            "leftPress": {"prefix": "pressLeft", "offsets": [-5,-5]},
+            "downPress": {"prefix": "pressDown", "offsets": [-2,-5]},
+            "upPress": {"prefix": "pressUp", "offsets": [-1,-1]},
+            "rightPress": {"prefix": "pressRight", "offsets": [-3,-3]}
+        }
+    },
+    "holdNote": {
+        "assetPath": "noteSkins/NOTE_hold_assets",
+        "offsets": [37,50],
+        "data": {}
+    }
+}
+```
+
+## Hurt Notes Style (region example)
+
+```json
+{
+    "notes": {
+        "assetPath": "noteSkins/HURTNOTE_assets",
+        "scale": 0.7,
+        "data": {
+            "left": {"prefix": "noteLeft"},
+            "down": {"prefix": "noteDown"},
+            "up": {"prefix": "noteUp"},
+            "right": {"prefix": "noteRight"}
+        }
+    },
+    "holdNote": {
+        "assetPath": "noteSkins/HURTNOTE_hold_assets",
+        "offsets": [37,50],
+        "data": {			
+            "left": {"region": [0,0,50,64]},
+			"down": {"region": [0,0,50,64]},
+			"up": {"region": [0,0,50,64]},
+			"right": {"region": [0,0,50,64]},
+			"leftEnd": {"region": [51,0,50,64]},
+			"downEnd": {"region": [51,0,50,64]},
+			"upEnd": {"region": [51,0,50,64]},
+			"rightEnd": {"region": [51,0,50,64]}}
+    }
+}
+```
 
 
 
