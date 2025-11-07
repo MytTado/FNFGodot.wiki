@@ -81,6 +81,14 @@ See more about in [Animation Data Structure](https://github.com/iMytDev/FNFGodot
 ## Splashes
 * `holdNoteCover`: Splash Data from Sustain Note.
 * `noteSplash`: Splash from Hit Notes.
+
+
+#Animation Names:
+
+## Notes:
+`left`: left animation;
+'down': down animation;
+'down': down animation;
 ---
 
 
