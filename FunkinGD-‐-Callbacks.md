@@ -43,15 +43,15 @@ Called when a dad note is hit
 ## onNoteMiss(note: $\color{#FFBBFF}{Note}$) 
 Called when the player miss a note.
 
-# Pre Hit Notes Methods
+## Pre Hit Notes Methods
 
-## onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
+### onPreHitNote(note: $\color{#FFBBFF}{Note}$, character: $\color{#FFBBFF}{Character}$) 
 Called before hit any note.
 
-## goodNoteHitPre(note: $\color{#FFBBFF}{Note}$) 
+### goodNoteHitPre(note: $\color{#FFBBFF}{Note}$) 
 *Note*: This method is called before score calculation and before the character play his sing animation.
 
-## opponentNoteHitPre(note:  $\color{#FFBBFF}{Note}$) 
+### opponentNoteHitPre(note:  $\color{#FFBBFF}{Note}$) 
 Called before hit the note. 
 
 onNoteMissPre(note: Note)
