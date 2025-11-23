@@ -37,3 +37,28 @@ Example:
 getPropertyFromGroup('playerStrums',0,'x') ## Discarded ❌
 getProperty('playerStrums.members[0].x') ## Correct way ✅
 ```
+
+
+# Keyboard Methods
+
+### `keyboardPressed` -> Input.[is_key_pressed](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-is-key-pressed)()
+```
+keyboardPressed('b') ## Discarded ❌
+Input.is_key_pressed(KEY_B) ## Correct way ✅
+```
+
+**Note:** `Input.is_key_pressed()` does not accept strings, instead, she uses keycodes; take a look at the full list _[here](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-key)_.
+
+
+# Random Methods
+### `getRandomFloat` -> [randf_range](https://docs.godotengine.org/en/stable/classes/class_@globalscope.html#class-globalscope-method-randf-range)
+```gdscript
+getRandomFloat(50.0) ## Discarded ❌
+randf_range(0.0,50.0) ## Correct way ✅
+```
+
+### `getRandomInt` -> [randi_range](https://docs.godotengine.org/en/stable/classes/class_@globalscope.html#class-globalscope-method-randi-range)
+```gdscript
+getRandomInt(50) ## Discarded ❌
+randf_range(0,50) ## Correct way ✅
+```
