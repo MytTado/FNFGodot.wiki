@@ -1,4 +1,4 @@
-## Why These Functions Were Not Added?
+## Why these functions were not added?
 Some functions were not created because they could already be used, either internally or in a way that already exists.
 
 # Color Methods
