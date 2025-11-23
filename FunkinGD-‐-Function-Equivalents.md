@@ -42,7 +42,7 @@ getProperty('playerStrums.members[0].x') ## Correct way ✅
 # Keyboard Methods
 
 ### `keyboardPressed` -> Input.[is_key_pressed](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-is-key-pressed)()
-```
+```gdscript
 keyboardPressed('b') ## Discarded ❌
 Input.is_key_pressed(KEY_B) ## Correct way ✅
 ```
