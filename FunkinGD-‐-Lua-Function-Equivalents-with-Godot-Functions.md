@@ -6,8 +6,8 @@ Some functions were not created because they could already be used, either inter
 [getColorFromName()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromname---colorfrom_string)  
 
 ### Group Methods
-[setPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setpropertyfromgroup---setproperty)
-[getPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setpropertyfromgroup---getproperty) 
+[setPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setpropertyfromgroup---setproperty)  
+[getPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getpropertyfromgroup---getproperty) 
 
 ### Keyboard Methods
 [keyboardJustPressed()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#keyboardpressed---inputis_key_pressed)
