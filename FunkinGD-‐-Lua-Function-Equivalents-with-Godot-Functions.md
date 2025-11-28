@@ -1,5 +1,16 @@
 ## Info:
-Some functions were not created because they could already be used, either internally or in a way that already exists.
+Some functions were not created because they could already be used, either internally or in a way that already exists. Among them is:
+
+getColorFromHex()  
+getColorFromName()  
+
+setPropertyFromGroup()  
+getPropertyFromGroup()  
+
+keyboardJustPressed()  
+
+getRandomFloat()  
+getRandomInt()  
 
 # Color Methods
 ### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
