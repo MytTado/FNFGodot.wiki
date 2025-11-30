@@ -1,7 +1,7 @@
-## Info:
+# Info:
 Some functions were not created because they could already be used, either internally or in a way that already exists. Among them is:
 
-### Color Methods
+## Color Methods
 [getColorFromHex()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromhex----colorhtml)  
 [getColorFromName()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromname---colorfrom_string)  
 
