@@ -1,5 +1,7 @@
 # Info:
-Some functions were not created because they could already be used, either internally or in a way that already exists. Among them is:
+Some functions were omitted because Godot already implements them natively or they can be accessed in other ways.  
+
+Below is a list of the functions:
 
 ## Color Methods
 [getColorFromHex()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromhex----colorhtml)  
