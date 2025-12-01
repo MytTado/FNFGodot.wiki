@@ -7,10 +7,6 @@ Below is a list of the functions:
 [getColorFromHex()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromhex----colorhtml)  
 [getColorFromName()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromname---colorfrom_string)  
 
-## Group Methods
-[setPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setpropertyfromgroup---setproperty)  
-[getPropertyFromGroup()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getpropertyfromgroup---getproperty) 
-
 ## Keyboard Methods
 [keyboardJustPressed()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#keyboardpressed---inputis_key_pressed)
 
@@ -32,27 +28,6 @@ Instead of writing `0xFF000000`, just use `000000`, the last 6 characters.
 ```gdscript
 getColorFromName('RED') ## Discarded ❌
 Color.from_string('red') ## Correct way ✅
-```
-
-# Group Methods 
-
-#### `setPropertyFromGroup` -> `setProperty`
-This is not added because `setProperty` already lets you access group elements directly using array indexing + dot syntax.
-
-Example: 
-```gdscript
-setPropertyFromGroup('playerStrums',0,'x',0.0) ## Discarded ❌
-setProperty('playerStrums.members[0].x', 0.0) ## Correct way  ✅
-```
-
-#### `getPropertyFromGroup` -> `getProperty`
-
-This is not added because `getProperty` already lets you get group properties directly using array indexing + dot syntax.
-
-Example: 
-```gdscript
-getPropertyFromGroup('playerStrums',0,'x') ## Discarded ❌
-getProperty('playerStrums.members[0].x') ## Correct way ✅
 ```
 
 
