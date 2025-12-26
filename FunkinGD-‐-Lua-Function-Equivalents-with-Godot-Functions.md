@@ -8,7 +8,7 @@ Below is a list of the functions:
 [getColorFromName()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getcolorfromname---colorfrom_string)  
 
 ## Keyboard Methods
-[keyboardJustPressed()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#keyboardpressed---inputis_key_pressed)
+[keyboardPressed()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#keyboardpressed---inputis_key_pressed)
 
 ## Random Methods
 [getRandomFloat()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomfloat---randf_range)  
