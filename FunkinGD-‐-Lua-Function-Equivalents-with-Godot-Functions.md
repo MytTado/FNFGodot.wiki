@@ -62,7 +62,7 @@ randf_range(0,50) ## Correct way ✅
 
 ## Object Methods
 
-### `setObjectCamera` - > `addSprite(object, front, camera)
+### `setObjectCamera` - > `addSprite(object, front, camera)`
 ```gdscript
 setObjectCamera('sprite','hud')  ## Discarded ❌
 addSprite('sprite', false, 'hud')  ## Correct way ✅
