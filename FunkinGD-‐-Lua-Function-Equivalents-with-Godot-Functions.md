@@ -15,7 +15,7 @@ Below is a list of the functions:
 [getRandomInt()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
 
 ## Object Methods
-[setObjectCamera()]
+[setObjectCamera()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
 
 # Color Methods
 ### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
@@ -60,7 +60,7 @@ getRandomInt(50) ## Discarded ❌
 randf_range(0,50) ## Correct way ✅
 ```
 
-##Object Methods
+## Object Methods
 
 ### `setObjectCamera` - > `addSprite(object, front, camera)
 ```gdscript
