@@ -14,12 +14,17 @@ Below is a list of the functions:
 [getRandomFloat()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomfloat---randf_range)  
 [getRandomInt()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
 
+## Object Methods
+[setObjectCamera()]
+
 # Color Methods
 ### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
 ```gdscript
 getColorFromHex('FFFFFFF') # Discarded ❌
 Color.html('ffffff') # or Color.WHITE ✅
 ```
+
+
 
 **Note:** `Color.html()` does not accept strings starting with `0xFF`.
 Instead of writing `0xFF000000`, just use `000000`, the last 6 characters.
@@ -53,4 +58,12 @@ randf_range(0.0,50.0) ## Correct way ✅
 ```gdscript
 getRandomInt(50) ## Discarded ❌
 randf_range(0,50) ## Correct way ✅
+```
+
+##Object Methods
+
+###`setObjectCamera` - > `addSprite(object, front, camera)
+```gdscript
+setObjectCamera('sprite','hud')  ## Discarded ❌
+addSprite('sprite', false, 'hud')  ## Correct way ✅
 ```
