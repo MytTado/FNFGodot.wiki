@@ -1,28 +1,30 @@
 # Character Callbacks
 ```gdscript
-onLoadCharacter(character_node: Character, type: Character.Type) 
+onCharacterLoaded(character_node: Character, type: Character.Type) 
 # Called when a character is loaded/precached (using "addCharacterToList" from PlayState)
 
 onCharacterChanged(type: String, character_node: Character, prev_character: Character) 
 # Called when a character is changed.
 ```
 
+# Strum Note Callbacks
+```gdscript
+onStrumCreated(strum: StrumNote, opponent_strum: bool}) # Called when a strum is created.
+```
+
 # Note Callbacks
 ```gdscript
-#region Load Callbacks
-onLoadStrum(strum: StrumNote, opponent_strum: bool}) # Called when a strum is loaded.
-
 onLoadNote(note: Note) # Called when a note is loaded
 
-#region Update callbacks
 onUpdateNote(note: Note) # Called when a note is updated
 
-onSpawnNote(note: Note) #Called when a note was spawned.
+onSpawnNote(note: Note) # Called when a note was spawned.
 
-#region Hit Callbacks
+
 onHitNote(note: Note) # Called when a note is hit.
 
-onHitThisNote(note: Note) # Called just in the script of the note's type.  
+onHitThisNote(note: Note) 
+# Called just in the script of the note's type.  
 #Example: If a `"Hurt Note"` is hit, this method will only be called in "custom_notetypes/Hurt Note.gd" script.
 
 goodNoteHit(note: Note) # Called when a boyfriend note is hit
@@ -43,6 +45,7 @@ onPreHitNote(note: Note) # Called just in the script of the note's type.
 onPreHitThisNote(note: Note)  # Called before hit note.
 
 opponentNoteHitPre(note: Note) #Called before hit opponent's note. 
+
 ```
 * # Splash Callbacks
 
@@ -65,19 +68,20 @@ onLoadThisEvent(variables: Dictionary, position: float) # Called when this event
 
 * # General Methods
 ```gdscript
-onCreate()/_init() # When the script is created
+onCreate() # When the script is initied.
+# Unlike the native _init function, this function is only called after the script has fully loaded.
 
-onCreatePost()  
-#Called when every assets of the game is loaded (Strum Notes, Notes, scripts, events, etc)
+onCreatePost() # Called when the script is inited andevery assets of the game is already created.
 
-onUpdate(delta: float) 
-#When the game is updating frame. (Called before update Notes, Events, Icons, etc)
+onUpdate(delta: float) # When the game is updating frame. (Called before update Notes, Events, Icons, etc)
 
 onUpdatePost(delta: float) 
 #When the game is ending the update (Called after update Notes, Events, Icons, etc)
 
-onUpdateScore()  #Called when the score was updated (when the player hits or miss a note)
+onUpdateScore() 
+# Called when the score was updated.
 ```  
+
 * # Combo Callbacks
 
 ```gdscript
@@ -101,7 +105,7 @@ onSectionHit()
 #If the section changes from 3 to 6, this signal will be emitted for sections 4, 5, and 6
 
 onSectionHitOnce() 
-#Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
+# Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
 ```
 
 
@@ -115,12 +119,12 @@ onTimerCompleted(tag: String, loops_left: int) #Called when a timer ends.
 
 * #  Script Callbacks
 
-```gdscirpt
+```gdscript
 onScriptAdded(script_tag: String)
 
 onScriptRemoved(script_tag: String)
 
-onDestroy() # Called when the script is being removed, normally called when restarting or exiting the song.
+onDestroy() # Called only in the script that is being removed.
 ```
 
 * # Stage Callbacks
