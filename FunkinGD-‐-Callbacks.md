@@ -132,7 +132,7 @@ onDestroy() # Called only in the script that is being removed.
 onMoveCamera(to_character: String) # Called when the camera is moved to a character.
 onPreLoadStage(stage_name: StringName) # Called before the stage changes.
 onLoadStage(stage_name: String) # Called when the stage is loaded/changed.
-``´
+```
 
 
 * # Cutscene Callbacks
