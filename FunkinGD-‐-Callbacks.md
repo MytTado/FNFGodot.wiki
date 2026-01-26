@@ -1,10 +1,8 @@
 # Character Callbacks
 ```gdscript
-onCharacterLoaded(character_node: Character, type: Character.Type) 
-# Called when a character is loaded/precached (using "addCharacterToList" from PlayState)
+onCharacterLoaded(character_node: Character2D | CharacterSprite3D, type: Character.Type) # Called when a character is loaded
 
-onCharacterChanged(type: String, character_node: Character, prev_character: Character) 
-# Called when a character is changed.
+onCharacterChanged(type: String, character_node: Character, prev_character: Character) # Called when a character is changed.
 ```
 
 # Strum Note Callbacks
@@ -89,10 +87,8 @@ onComboCreated(combo_sprite:  Node2D, rating: StringName(&'sick',&'good',&'bad' 
 onNumComboCreated(num_sprite: Node2D, number: int, index: int) 
 ```
 
-* # Song Callbacks
+* # Rhythm Callbacks
 ```gdscript
-onSongStart() #When the song starts.
-
 onEndSong() #When the song ends. Use "return Function_Stop" to cancel the exit to the menu.
 
 onStepHit() #When a step is hit.
@@ -108,6 +104,13 @@ onSectionHitOnce()
 # Emitted once after the full section change is completed. Use this if you only need a single notification per section change.
 ```
 
+* # Song Callsbacks
+```gdscript
+onSongStart() #When the song starts.
+
+onStartCountdown() ## Called when the game is about to start the countdown. To prevent this, return "Function_Stop" property.
+onEndSong() ## Called when the game is about to exit the song. To prevent this, return "Function_Stop" property.
+```
 
 * # Tasks Completed
 ```gdscript
@@ -124,13 +127,12 @@ onScriptAdded(script_tag: String)
 
 onScriptRemoved(script_tag: String)
 
-onDestroy() # Called only in the script that is being removed.
+onDestroy() # Called whe the script is being removed.
 ```
 
 * # Stage Callbacks
 ```gdscript
 onMoveCamera(to_character: String) # Called when the camera is moved to a character.
-onPreLoadStage(stage_name: StringName) # Called before the stage changes.
 onLoadStage(stage_name: String) # Called when the stage is loaded/changed.
 ```
 
