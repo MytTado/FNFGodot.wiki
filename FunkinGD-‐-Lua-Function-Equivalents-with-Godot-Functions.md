@@ -80,7 +80,7 @@ addSprite('sprite', false, 'hud') ## New way ✅
 ## Shader Methods
 
 ## `setShader*` -> `setShaderParameter`
-```
+```gdscript
 setShaderFloat("grey","strength",0.5) ## Discarded ❌
 setShaderParameter("grey","strength",0.5) ## New way ✅
 
@@ -89,7 +89,7 @@ setShaderParam("grey","inverted", true) ## New way ✅
 ```
 
 ## `getShader*` -> `getShaderParameter`
-```
+```gdscript
 getShaderFloat("grey","strength") ## Discarded ❌
 getShaderParameter("grey","strength",0.5) ## New way ✅
 
