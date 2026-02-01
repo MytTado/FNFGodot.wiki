@@ -21,7 +21,7 @@ Below is a list of the functions:
 [removeSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#removespriteshader----objectmaterial)
 
 # Color Methods
-### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
+### `getColorFromHex` - > [Color.html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
 ```gdscript
 getColorFromHex('FFFFFFF') # Discarded ❌
 Color.html('ffffff') # New Way✅
@@ -33,7 +33,7 @@ Color("ffffff") # Also works
 **Note:** `Color()` does not accept strings starting with `0xFF`.
 Instead of writing `0xFF000000`, just use `000000` (the last 6 characters).
 
-### `getColorFromName` -> Color.[from_string](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-from-string)()
+### `getColorFromName` -> [Color.from_string](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-from-string)()
 ```gdscript
 getColorFromName('RED') ## Discarded ❌
 Color.from_string('red') ## New way ✅
@@ -42,7 +42,7 @@ Color.from_string('red') ## New way ✅
 
 # Keyboard Methods
 
-### `keyboardPressed` -> Input.[is_key_pressed](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-is-key-pressed)()
+### `keyboardPressed` -> [Input.is_key_pressed](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-is-key-pressed)()
 ```gdscript
 keyboardPressed('b') ## Discarded ❌
 Input.is_key_pressed(KEY_B) ## New way ✅
