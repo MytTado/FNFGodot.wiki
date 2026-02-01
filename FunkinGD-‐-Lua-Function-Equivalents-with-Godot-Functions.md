@@ -21,7 +21,7 @@ Below is a list of the functions:
 ### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
 ```gdscript
 getColorFromHex('FFFFFFF') # Discarded ❌
-Color.html('ffffff') # or Color.WHITE ✅
+Color('ffffff') # or Color.WHITE ✅
 ```
 
 
@@ -32,7 +32,7 @@ Instead of writing `0xFF000000`, just use `000000`, the last 6 characters.
 ### `getColorFromName` -> Color.[from_string](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-from-string)()
 ```gdscript
 getColorFromName('RED') ## Discarded ❌
-Color.from_string('red') ## Correct way ✅
+Color.from_string('red') ## New way ✅
 ```
 
 
@@ -41,7 +41,7 @@ Color.from_string('red') ## Correct way ✅
 ### `keyboardPressed` -> Input.[is_key_pressed](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-is-key-pressed)()
 ```gdscript
 keyboardPressed('b') ## Discarded ❌
-Input.is_key_pressed(KEY_B) ## Correct way ✅
+Input.is_key_pressed(KEY_B) ## New way ✅
 ```
 
 **Note:** `Input.is_key_pressed()` does not accept strings, instead, she uses keycodes; take a look at the full list _[here](https://docs.godotengine.org/en/stable/classes/class_%40globalscope.html#enum-globalscope-key)_.
@@ -51,19 +51,35 @@ Input.is_key_pressed(KEY_B) ## Correct way ✅
 ### `getRandomFloat` -> [randf_range](https://docs.godotengine.org/en/stable/classes/class_@globalscope.html#class-globalscope-method-randf-range)
 ```gdscript
 getRandomFloat(50.0) ## Discarded ❌
-randf_range(0.0,50.0) ## Correct way ✅
+randf_range(0.0,50.0) ## New way ✅
 ```
 
 ### `getRandomInt` -> [randi_range](https://docs.godotengine.org/en/stable/classes/class_@globalscope.html#class-globalscope-method-randi-range)
 ```gdscript
 getRandomInt(50) ## Discarded ❌
-randf_range(0,50) ## Correct way ✅
+randf_range(0,50) ## New way ✅
 ```
 
 ## Object Methods
 
 ### `setObjectCamera` - > `addSprite(object, front, camera)`
 ```gdscript
-setObjectCamera('sprite','hud')  ## Discarded ❌
-addSprite('sprite', false, 'hud')  ## Correct way ✅
+setObjectCamera('sprite','hud') ## Discarded ❌
+addSprite('sprite', false, 'hud') ## New way ✅
+
+```
+
+
+### `setSpriteShader` - > `object.material`
+```gdscript
+setSpriteShader(object, "Greyscale") ## Discarded ❌
+
+var shader = initShader("Greyscale")
+setProperty("object.material", shader) ## New way ✅
+```
+
+### `removeSpriteShader` - > `object.material`
+```gdscript
+removeSpriteShader(object) ## Discarded ❌
+setProperty("object.material", null) ## New way ✅
 ```
