@@ -29,8 +29,8 @@ Color('ffffff') # or Color.WHITE ✅
 
 
 
-**Note:** `Color.html()` does not accept strings starting with `0xFF`.
-Instead of writing `0xFF000000`, just use `000000`, the last 6 characters.
+**Note:** `Color()` does not accept strings starting with `0xFF`.
+Instead of writing `0xFF000000`, just use `000000` (the last 6 characters).
 
 ### `getColorFromName` -> Color.[from_string](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-from-string)()
 ```gdscript
