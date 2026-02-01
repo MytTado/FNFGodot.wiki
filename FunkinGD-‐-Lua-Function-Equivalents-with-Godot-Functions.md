@@ -17,7 +17,7 @@ Below is a list of the functions:
 ## Object Methods
 [setObjectCamera()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
 [loadGraphic()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#loadgraphic----objecttexture)
-
+[setGraphicSize()]
 ## Shader Methods
 [setSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)  
 [removeSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#removespriteshader----objectmaterial)
@@ -81,6 +81,12 @@ addSprite('sprite', false, 'hud') ## New way ✅
 ```gdscript
 loadGraphic("sprite","image") ## Discarded ❌
 setProperty("sprite.texture", Paths.texture(image)) ## New way ✅
+```
+
+### `setGraphicSize` - > `object.region_rect.size`
+```gdscript
+setGraphicSize("sprite",0.5,0.5) ## Discarded ❌
+setProperty("sprite.region_rect.size", Vector2(0.5,0.5) ## New way ✅
 ```
 
 ## Shader Methods
