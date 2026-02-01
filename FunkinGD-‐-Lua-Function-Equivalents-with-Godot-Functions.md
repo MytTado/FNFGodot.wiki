@@ -22,7 +22,7 @@ Below is a list of the functions:
 [setSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)  
 [removeSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#removespriteshader----objectmaterial)
 
-[setShader*()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)
+[setShader*()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)  
 [getShader*()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#removespriteshader----objectmaterial)
 
 # Color Methods
