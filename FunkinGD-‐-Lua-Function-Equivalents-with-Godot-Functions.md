@@ -17,8 +17,11 @@ Below is a list of the functions:
 ## Object Methods
 [setObjectCamera()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
 
+
+## Shader Methods
 [setSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)  
 [removeSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#removespriteshader----objectmaterial)
+[setShader*()]
 
 # Color Methods
 ### `getColorFromHex` - > [Color.html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
@@ -70,9 +73,27 @@ randf_range(0,50) ## New way ✅
 ```gdscript
 setObjectCamera('sprite','hud') ## Discarded ❌
 addSprite('sprite', false, 'hud') ## New way ✅
-
 ```
 
+## Shader Methods
+
+## `setShader*` -> `setShaderParameter`
+```
+setShaderFloat("grey","strength",0.5) ## Discarded ❌
+setShaderParameter("grey","strength",0.5) ## New way ✅
+
+setShaderBool("grey","inverted", true) ## Discarded ❌
+setShaderParam("grey","inverted", true) ## New way ✅
+```
+
+## `getShader*` -> `getShaderParameter`
+```
+getShaderFloat("grey","strength") ## Discarded ❌
+getShaderParameter("grey","strength",0.5) ## New way ✅
+
+getShaderBool("grey","inverted") ## Discarded ❌
+setShaderParameter("grey","inverted") ## New way ✅
+```
 
 ### `setSpriteShader` - > `object.material`
 ```gdscript
