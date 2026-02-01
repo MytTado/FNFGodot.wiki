@@ -16,7 +16,7 @@ Below is a list of the functions:
 
 ## Object Methods
 [setObjectCamera()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#getrandomint---randi_range)
-
+[loadGraphic()]  (https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#loadgraphic---objecttexture
 
 ## Shader Methods
 [setSpriteShader()](https://github.com/iMytDev/FNFGodot/wiki/FunkinGD-%E2%80%90-Lua-Function-Equivalents-with-Godot-Functions#setspriteshader----objectmaterial)  
@@ -75,6 +75,12 @@ randf_range(0,50) ## New way ✅
 ```gdscript
 setObjectCamera('sprite','hud') ## Discarded ❌
 addSprite('sprite', false, 'hud') ## New way ✅
+```
+
+### `loadGraphic` - > `object.texture`
+```gdscript
+loadGraphic("sprite","image") ## Discarded ❌
+setProperty("sprite.texture", Paths.texture(image)) ## New way ✅
 ```
 
 ## Shader Methods
