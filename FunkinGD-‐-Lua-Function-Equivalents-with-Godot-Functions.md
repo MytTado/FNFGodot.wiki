@@ -24,7 +24,8 @@ Below is a list of the functions:
 ### `getColorFromHex` - > Color.[html](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color-method-html)()
 ```gdscript
 getColorFromHex('FFFFFFF') # Discarded ❌
-Color('ffffff') # or Color.WHITE ✅
+Color.from_string('ffffff') # New Way✅
+Color("ffffff") # Also works
 ```
 
 
