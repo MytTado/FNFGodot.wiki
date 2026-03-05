@@ -1,3 +1,5 @@
+#Script with all callbacks: 
+
 # Character Callbacks
 ```gdscript
 onCharacterLoaded(character_node: Character2D | CharacterSprite3D, type: Character.Type) # Called when a character is loaded
